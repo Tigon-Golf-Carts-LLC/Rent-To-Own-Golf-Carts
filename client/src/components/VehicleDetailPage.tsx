@@ -144,7 +144,7 @@ export default function VehicleDetailPage({
                   {description}
                 </p>
                 <div className="flex items-center gap-4 mb-8">
-                  <div className="text-3xl font-bold text-theme-orange">{price}</div>
+                  <div className="text-3xl font-bold text-white">{price}</div>
                   <div className="flex items-center gap-1">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
@@ -153,20 +153,20 @@ export default function VehicleDetailPage({
                   </div>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4 flex-wrap">
-                  <a href="tel:1-844-844-6638">
-                    <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  <a href="tel:1-844-844-6638" className="w-full sm:w-auto">
+                    <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full">
                       <Phone className="w-5 h-5 mr-2" />
                       Call 1-844-844-6638
                     </Button>
                   </a>
-                  <Link href="/contact">
-                    <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
+                  <Link href="/contact" className="w-full sm:w-auto">
+                    <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100 w-full">
                       Request Quote
                     </Button>
                   </Link>
                 </div>
                 <div className="mt-4">
-                  <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer">
+                  <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto block">
                     <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white w-full sm:w-auto" data-testid="button-apply-vehicle">
                       Apply Now - Rent To Own
                     </Button>
@@ -266,14 +266,14 @@ export default function VehicleDetailPage({
               Get complete specifications, pricing, and availability information from TIGON Golf Carts.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href={tigoUrl} target="_blank" rel="noopener noreferrer">
-                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+              <a href={tigoUrl} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full">
                   <ExternalLink className="w-5 h-5 mr-2" />
                   View {vehicleName} Details
                 </Button>
               </a>
-              <Link href="/contact">
-                <Button size="lg" variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white">
+              <Link href="/contact" className="w-full sm:w-auto">
+                <Button size="lg" variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white w-full">
                   Schedule Test Drive
                 </Button>
               </Link>
@@ -328,19 +328,19 @@ export default function VehicleDetailPage({
               Contact Rent To Own Golf Carts today for pricing, availability, and to start your rent-to-own journey.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer">
-                <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white">
+              <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+                <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white w-full">
                   Apply Now - Rent To Own
                 </Button>
               </a>
-              <a href="tel:1-844-844-6638">
-                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+              <a href="tel:1-844-844-6638" className="w-full sm:w-auto">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full">
                   <Phone className="w-5 h-5 mr-2" />
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="/contact">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-theme-primary">
+              <Link href="/contact" className="w-full sm:w-auto">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-theme-primary w-full">
                   Contact Us Today
                 </Button>
               </Link>
