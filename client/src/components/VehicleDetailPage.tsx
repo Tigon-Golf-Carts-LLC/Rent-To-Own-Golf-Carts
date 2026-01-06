@@ -152,7 +152,7 @@ export default function VehicleDetailPage({
                     <span className="ml-2 text-sm">5.0 Rating</span>
                   </div>
                 </div>
-                <div className="flex flex-col sm:flex-row gap-4">
+                <div className="flex flex-col sm:flex-row gap-4 flex-wrap">
                   <a href="tel:1-844-844-6638">
                     <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                       <Phone className="w-5 h-5 mr-2" />
@@ -164,6 +164,13 @@ export default function VehicleDetailPage({
                       Request Quote
                     </Button>
                   </Link>
+                </div>
+                <div className="mt-4">
+                  <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer">
+                    <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white w-full sm:w-auto" data-testid="button-apply-vehicle">
+                      Apply Now - Rent To Own
+                    </Button>
+                  </a>
                 </div>
               </div>
               <div className="relative">
