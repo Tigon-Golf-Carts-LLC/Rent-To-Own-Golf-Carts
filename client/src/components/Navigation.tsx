@@ -48,7 +48,7 @@ export default function Navigation() {
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             <div className="flex items-baseline space-x-6">
-              {navItems.map((item) => (
+              {navItems.filter(item => item.path !== "/").map((item) => (
                 <Link
                   key={item.path}
                   href={item.path}
