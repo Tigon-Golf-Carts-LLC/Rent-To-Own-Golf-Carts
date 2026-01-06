@@ -2,33 +2,34 @@
 <OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"
                        xmlns:moz="http://www.mozilla.org/2006/browser/search/">
   
-  <ShortName>Neighborhood Golf Carts</ShortName>
-  <Description>Search America's premier neighborhood golf cart dealership. DENAGO & Evolution street-legal electric vehicles serving all 50 US states.</Description>
-  <Image width="16" height="16" type="image/x-icon">https://neighborgolfcarts.com/favicon.ico</Image>
-  <Image width="64" height="64" type="image/png">https://neighborgolfcarts.com/favicon-64.png</Image>
+  <ShortName>Rent To Own Golf Carts</ShortName>
+  <Description>Search America's premier rent-to-own golf cart program. DENAGO & Evolution electric vehicles with flexible financing serving all 50 US states.</Description>
+  <Image width="16" height="16" type="image/x-icon">https://renttoowngolfcarts.com/favicon.ico</Image>
+  <Image width="64" height="64" type="image/png">https://renttoowngolfcarts.com/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png</Image>
   
-  <Url type="text/html" method="get" template="https://neighborgolfcarts.com/search?q={searchTerms}"/>
-  <Url type="application/opensearchdescription+xml" rel="self" template="https://neighborgolfcarts.com/opensearch.xml"/>
+  <Url type="text/html" method="get" template="https://renttoowngolfcarts.com/search?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://renttoowngolfcarts.com/opensearch.xml"/>
   
   <Language>en-US</Language>
   <OutputEncoding>UTF-8</OutputEncoding>
   <InputEncoding>UTF-8</InputEncoding>
   
-  <Developer>Neighborhood Golf Carts Development Team</Developer>
-  <Contact>info@neighborgolfcarts.com</Contact>
-  <Attribution>Neighborhood Golf Carts - America's Premier Street-Legal Neighborhood Golf Cart Dealership</Attribution>
+  <Developer>Rent To Own Golf Carts Development Team</Developer>
+  <Contact>info@renttoowngolfcarts.com</Contact>
+  <Attribution>Rent To Own Golf Carts - America's Premier Rent-to-Own Golf Cart Program</Attribution>
   
   <SyndicationRight>open</SyndicationRight>
   <AdultContent>false</AdultContent>
   
+  <Query role="example" searchTerms="rent to own golf cart" />
   <Query role="example" searchTerms="DENAGO EV City" />
   <Query role="example" searchTerms="Evolution D5 Maverick" />
-  <Query role="example" searchTerms="neighborhood golf carts California" />
-  <Query role="example" searchTerms="street legal golf carts Texas" />
+  <Query role="example" searchTerms="golf cart financing bad credit" />
+  <Query role="example" searchTerms="no credit check golf carts" />
   
-  <moz:SearchForm>https://neighborgolfcarts.com/</moz:SearchForm>
+  <moz:SearchForm>https://renttoowngolfcarts.com/</moz:SearchForm>
   <moz:UpdateInterval>7</moz:UpdateInterval>
-  <moz:UpdateUrl>https://neighborgolfcarts.com/opensearch.xml</moz:UpdateUrl>
-  <moz:IconUpdateUrl>https://neighborgolfcarts.com/favicon.ico</moz:IconUpdateUrl>
+  <moz:UpdateUrl>https://renttoowngolfcarts.com/opensearch.xml</moz:UpdateUrl>
+  <moz:IconUpdateUrl>https://renttoowngolfcarts.com/favicon.ico</moz:IconUpdateUrl>
   
 </OpenSearchDescription>

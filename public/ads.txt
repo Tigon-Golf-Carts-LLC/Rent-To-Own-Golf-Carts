@@ -1,17 +1,18 @@
-# ads.txt - Neighborhood Golf Carts
+# ads.txt - Rent To Own Golf Carts
 # Authorized Digital Sellers Declaration
+# Last Updated: 2026-01-06
 
 # ADVERTISING TRANSPARENCY DECLARATION
-# This file identifies authorized digital advertising sellers for neighborgolfcarts.com
+# This file identifies authorized digital advertising sellers for renttoowngolfcarts.com
 # in compliance with IAB Tech Lab ads.txt standard
 
 # BUSINESS ADVERTISING AUTHORIZATION
-# Company: Neighborhood Golf Carts
-# Industry: Street-Legal Neighborhood Golf Cart Dealership
-# Website: https://neighborgolfcarts.com
+# Company: Rent To Own Golf Carts
+# Industry: Rent-to-Own Electric Golf Cart Provider
+# Website: https://renttoowngolfcarts.com
 # Contact: 1-844-844-6638
 # Service Area: ALL 50 United States
-# Focus: Residential neighborhood electric golf carts
+# Business Model: Rent-to-Own with Equity Building
 
 # GOOGLE ADVERTISING PLATFORMS (AUTHORIZED)
 google.com, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
@@ -28,27 +29,27 @@ facebook.com, EXAMPLE123456789, DIRECT, c3e20eee3f780d68
 bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 
 # BUSINESS CLASSIFICATION FOR ADVERTISING
-# Primary Industry: Automotive - Electric Vehicles
-# Secondary Industry: Recreation - Golf Equipment  
+# Primary Industry: Automotive - Electric Vehicles / Financial Services
+# Secondary Industry: Recreation - Golf Equipment
 # Geographic Focus: Nationwide - All 50 US States
-# Service Categories: Sales, Service, Financing
-# Target Market: Residential neighborhoods and communities
+# Service Categories: Rent-to-Own, Financing, Delivery
+# Target Market: Bad credit customers, credit builders, flexible financing seekers
 
 # ADVERTISING POLICY STATEMENT
-# Neighborhood Golf Carts maintains strict advertising standards:
-# - Honest and accurate product representation
-# - Transparent pricing without hidden fees
-# - Compliance with automotive advertising regulations
-# - Focus on environmental benefits of electric vehicles
+# Rent To Own Golf Carts maintains strict advertising standards:
+# - Honest and accurate program representation
+# - Transparent pricing and terms
+# - Compliance with financing advertising regulations
+# - Focus on credit-friendly financing options
 # - Nationwide service emphasis
-# - Family and community-oriented messaging
+# - Customer-focused messaging
 
-# AUTHORIZED ADVERTISING CONTENT THEMES
-# - Street-legal neighborhood electric golf carts
-# - DENAGO and Evolution vehicle specifications
-# - Nationwide delivery and service
-# - State-specific regulations and compliance
-# - Environmental benefits of electric transportation
-# - Family-friendly transportation solutions
-# - Residential community mobility
-# - Seasonal promotions and financing options
+# ADVERTISING KEYWORDS
+# rent to own golf carts, golf cart financing, bad credit golf carts
+# no credit check golf carts, lease to own golf carts, golf cart payment plans
+# DENAGO golf carts, Evolution golf carts, electric golf carts
+
+# CONTACT FOR ADVERTISING INQUIRIES
+# Phone: 1-844-844-6638
+# Email: info@renttoowngolfcarts.com
+# Website: https://renttoowngolfcarts.com

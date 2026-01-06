@@ -1,12 +1,14 @@
-# Humans.txt - Neighborhood Golf Carts
+# Humans.txt - Rent To Own Golf Carts
 # The humans responsible for building this website
+# Last Updated: 2026-01-06
 
 /* TEAM */
 
 Business Owner & Operations Director
-Name: Neighborhood Golf Carts Management Team
+Name: Rent To Own Golf Carts Management Team
 Service Area: Nationwide - All 50 US States
-Contact: 1-844-844-6638
+Phone: 1-844-844-6638
+Email: info@renttoowngolfcarts.com
 
 Web Development & Digital Strategy
 AI-Powered Development: Advanced AI systems
@@ -24,7 +26,7 @@ Technology Partners:
 
 /* SITE */
 
-Last Updated: November 24, 2025
+Last Updated: January 6, 2026
 Technology: React + TypeScript frontend, Node.js backend
 Standards: HTML5, CSS3, ES6+, Responsive Design
 Components: shadcn/ui with Radix UI primitives
@@ -34,49 +36,32 @@ IDE: Replit collaborative development environment
 
 /* BUSINESS INFORMATION */
 
-Company: Neighborhood Golf Carts
-Industry: Street-Legal Neighborhood Golf Cart Dealership
+Company: Rent To Own Golf Carts
+Industry: Rent-to-Own Electric Golf Cart Provider
 Service Area: Nationwide - All 50 United States
-Focus: Residential neighborhood communities
+Business Model: Rent-to-Own with Equity Building
 Specialties: DENAGO & Evolution Electric Vehicles
-Services: Sales, Service, Financing, Delivery
+Services: Rent-to-Own Programs, Nationwide Delivery, Customer Support
 
 Primary Brands:
-- DENAGO Electric Vehicles (Urban mobility & neighborhood carts)
-- Evolution Electric Vehicles (Classic, D5 Maverick, D6 Max series)
+- DENAGO Electric Vehicles (Urban mobility & premium carts)
+- Evolution Electric Vehicles (Performance & utility carts)
 
-Geographic Coverage:
-Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut,
-Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa,
-Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan,
-Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire,
-New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio,
-Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota,
-Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia,
-Wisconsin, Wyoming - serving residential neighborhoods nationwide
+Rent-to-Own Program Features:
+- Upfront option fee secures purchase right
+- Monthly payments with rent credits
+- Locked-in purchase price from day one
+- Works with bad credit and no credit
+- Flexible terms for all budgets
+- Nationwide delivery
 
-/* DEVELOPMENT APPROACH */
+/* CONTACT */
 
-Methodology: Agile development with AI-assisted coding
-Architecture: Modern full-stack JavaScript application
-Database: PostgreSQL with Drizzle ORM
-State Management: TanStack Query for server state
-Form Handling: React Hook Form with Zod validation
-Routing: Wouter for client-side navigation
-Styling: Tailwind CSS utility-first framework
-Components: shadcn/ui component library
-Build Tool: Vite for fast development and building
-Deployment: Replit deployment platform
+Phone: 1-844-844-6638
+Email: info@renttoowngolfcarts.com
+Website: https://renttoowngolfcarts.com
+Apply Online: https://app.hci.net/appxpress/qualify/rto?n=1&d=1342
 
-/* ACCESSIBILITY */
+/* SOCIAL */
 
-Standards: WCAG 2.1 AA compliance target
-Features: Semantic HTML, keyboard navigation, screen reader support
-Testing: Automated accessibility testing with manual verification
-Colors: High contrast ratios, color-blind friendly palette
-
-/* FOCUS */
-
-Mission: Providing street-legal neighborhood golf carts to residential
-communities across all 50 US states with a focus on family-friendly,
-environmentally conscious electric transportation solutions
+Available on major social platforms

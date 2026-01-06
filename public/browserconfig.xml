@@ -2,11 +2,11 @@
 <browserconfig>
   <msapplication>
     <tile>
-      <square70x70logo src="/favicon-70.png"/>
-      <square150x150logo src="/favicon-150.png"/>
-      <wide310x150logo src="/favicon-310x150.png"/>
-      <square310x310logo src="/favicon-310.png"/>
-      <TileColor>#10b981</TileColor>
+      <square70x70logo src="/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png"/>
+      <square150x150logo src="/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png"/>
+      <wide310x150logo src="/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png"/>
+      <square310x310logo src="/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png"/>
+      <TileColor>#0e2e55</TileColor>
     </tile>
     <badge>
       <polling-uri src="/api/notifications/tile-badge"/>

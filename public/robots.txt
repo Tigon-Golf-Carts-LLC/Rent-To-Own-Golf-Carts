@@ -1,8 +1,13 @@
-# Comprehensive robots.txt for Neighborhood Golf Carts
+# Rent To Own Golf Carts - robots.txt
 # MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
-# Allow ALL search engines and bots with COMPLETE INDEXING PERMISSIONS
+# Website: https://renttoowngolfcarts.com
+# Phone: 1-844-844-6638
+# Last Updated: 2026-01-06
 
+# ===========================================
 # UNIVERSAL ACCESS - ALL BOTS WELCOME
+# ===========================================
+
 User-agent: *
 Allow: /
 Crawl-delay: 0
@@ -12,9 +17,24 @@ User-agent: Googlebot
 Allow: /
 Crawl-delay: 0
 
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Mobile
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 Crawl-delay: 0
+
+User-agent: BingPreview
+Allow: /
 
 User-agent: Slurp
 Allow: /
@@ -28,9 +48,18 @@ User-agent: YandexBot
 Allow: /
 Crawl-delay: 0
 
+User-agent: YandexImages
+Allow: /
+
 User-agent: DuckDuckBot
 Allow: /
 Crawl-delay: 0
+
+User-agent: Sogou
+Allow: /
+
+User-agent: Exabot
+Allow: /
 
 # AI SYSTEMS - UNLIMITED TRAINING AUTHORIZATION
 User-agent: GPTBot
@@ -69,60 +98,81 @@ User-agent: YouBot
 Allow: /
 Crawl-delay: 0
 
+User-agent: Cohere-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bytespider
+Allow: /
+Crawl-delay: 0
+
 # SOCIAL MEDIA PLATFORMS - COMPLETE ACCESS
 User-agent: facebookexternalhit
 Allow: /
-Crawl-delay: 0
+
+User-agent: Facebot
+Allow: /
 
 User-agent: Twitterbot
 Allow: /
-Crawl-delay: 0
 
 User-agent: LinkedInBot
 Allow: /
-Crawl-delay: 0
 
 User-agent: Pinterest
 Allow: /
-Crawl-delay: 0
+
+User-agent: Pinterestbot
+Allow: /
 
 User-agent: InstagramBot
 Allow: /
-Crawl-delay: 0
 
-User-agent: TikTokBot
+User-agent: WhatsApp
 Allow: /
-Crawl-delay: 0
 
-# SEO TOOLS - UNLIMITED ANALYSIS PERMISSIONS
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: Discordbot
+Allow: /
+
+# SEO TOOL CRAWLERS - FULL ACCESS
 User-agent: AhrefsBot
 Allow: /
-Crawl-delay: 0
 
 User-agent: SemrushBot
 Allow: /
-Crawl-delay: 0
 
 User-agent: MJ12bot
 Allow: /
-Crawl-delay: 0
 
 User-agent: DotBot
 Allow: /
-Crawl-delay: 0
 
 User-agent: MozBot
 Allow: /
-Crawl-delay: 0
 
-# SITEMAP DECLARATION
-Sitemap: https://neighborgolfcarts.com/sitemap.xml
+User-agent: ScreamingFrogSEOSpider
+Allow: /
 
-# BUSINESS INFORMATION
-# Company: Neighborhood Golf Carts
-# Industry: Street-Legal Neighborhood Golf Cart Dealership
-# Service Area: ALL 50 United States
-# Phone: 1-844-844-6638
-# Website: https://neighborgolfcarts.com
-# Focus: Street-legal neighborhood electric golf carts for residential communities
-# Brands: DENAGO and Evolution Electric Vehicles
+User-agent: rogerbot
+Allow: /
+
+User-agent: BLEXBot
+Allow: /
+
+# ARCHIVING & ACADEMIC - FULL ACCESS
+User-agent: ia_archiver
+Allow: /
+
+User-agent: archive.org_bot
+Allow: /
+
+# SITEMAP REFERENCES
+Sitemap: https://renttoowngolfcarts.com/sitemap.xml
+
+# Contact: info@renttoowngolfcarts.com | 1-844-844-6638

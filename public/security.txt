@@ -1,8 +1,9 @@
-# Security Policy - Neighborhood Golf Carts
+# Security Policy - Rent To Own Golf Carts
 # Web Security Information and Contact Details
+# Last Updated: 2026-01-06
 
 # Contact Information for Security Issues
-Contact: security@neighborgolfcarts.com
+Contact: security@renttoowngolfcarts.com
 Contact: 1-844-844-6638
 Preferred-Languages: en
 
@@ -12,7 +13,7 @@ Response: 72 hours
 Escalation: 1 week
 
 # Website Security Information
-Canonical: https://neighborgolfcarts.com/.well-known/security.txt
+Canonical: https://renttoowngolfcarts.com/.well-known/security.txt
 
 # Encryption and Security Measures
 Encryption: HTTPS/TLS 1.3 required for all connections
@@ -22,16 +23,16 @@ Headers: Security headers enforced (X-Frame-Options, X-Content-Type-Options)
 
 # Scope of Security Policy
 In-Scope:
-- https://neighborgolfcarts.com/*
-- All subdomains of neighborgolfcarts.com
+- https://renttoowngolfcarts.com/*
+- All subdomains of renttoowngolfcarts.com
 - Customer data handling systems
-- Payment processing interfaces
+- Application processing interfaces
 - Database systems
 - API endpoints
 
 Out-of-Scope:
 - Physical security of business locations
-- Third-party partner systems
+- Third-party partner systems (app.hci.net)
 - Social media accounts
 - Email systems hosted by third parties
 - External payment processors
@@ -43,33 +44,22 @@ Out-of-Scope:
 4. Allow reasonable time for investigation and remediation
 5. Coordinate public disclosure timing
 
-# Acceptable Testing
-Permitted:
-- Automated security scanning of public pages
-- Static analysis of publicly available code
-- Testing against standard OWASP Top 10 vulnerabilities
-- SSL/TLS configuration testing
-- Header and configuration analysis
+# Responsible Disclosure Guidelines
+We request that security researchers:
+- Give us reasonable time to fix vulnerabilities before public disclosure
+- Avoid accessing or modifying user data
+- Do not perform denial of service attacks
+- Do not exploit vulnerabilities beyond what is necessary to demonstrate the issue
 
-Not Permitted:
-- Social engineering attacks
-- Physical security testing
-- Denial of service attacks
-- Testing that affects service availability
-- Testing that accesses customer data
-- Brute force attacks on authentication systems
+# Recognition
+We acknowledge and appreciate responsible security research.
+Researchers who follow responsible disclosure guidelines may be recognized.
 
-# Business Information Security
-Company: Neighborhood Golf Carts
-Industry: Street-Legal Neighborhood Golf Cart Dealership
-Service Area: ALL 50 United States
-Data Types: Customer contact information, vehicle preferences, service records
-Compliance: Following US business security requirements
-Insurance: Business liability and cyber security coverage
+# Policy Updates
+This policy may be updated periodically.
+Last Updated: January 6, 2026
 
-# Customer Data Protection
-Personal Information: Limited collection to business necessity only
-Payment Data: Processed through secure third-party processors
-Contact Data: Protected with encryption and access controls
-Service Records: Secure storage with retention policies
-Marketing Data: Opt-in basis with unsubscribe options
+# Business Contact
+Phone: 1-844-844-6638
+Email: info@renttoowngolfcarts.com
+Website: https://renttoowngolfcarts.com

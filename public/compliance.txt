@@ -1,0 +1,142 @@
+# Compliance & Standards Documentation - Rent To Own Golf Carts
+# Regulatory and Industry Compliance Information
+# Website: https://renttoowngolfcarts.com
+# Last Updated: 2026-01-06
+
+## REGULATORY COMPLIANCE
+
+### Consumer Protection Compliance
+- Truth in Lending Act (TILA) compliance
+- Consumer Financial Protection Bureau (CFPB) guidelines
+- Fair Credit Reporting Act (FCRA) compliance
+- Equal Credit Opportunity Act (ECOA) adherence
+- Clear disclosure of all terms and conditions
+- Transparent pricing without hidden fees
+
+### Rent-to-Own Industry Standards
+- Compliance with state-specific rent-to-own regulations
+- Clear disclosure of total cost of ownership
+- Transparent payment structure
+- Early purchase options disclosed
+- Default and return policies clearly stated
+
+### Automotive Industry Standards
+- Low Speed Vehicle (LSV) regulations compliance
+- Department of Transportation (DOT) standards
+- Federal Motor Vehicle Safety Standards (FMVSS)
+- State-specific vehicle registration requirements
+- Street-legal vehicle compliance by state
+
+## DIGITAL COMPLIANCE
+
+### GDPR Compliance
+- Privacy policy clearly accessible
+- Cookie consent mechanisms
+- Data subject access request procedures
+- Data portability options
+- Right to erasure (right to be forgotten)
+- Data breach notification procedures
+
+### CCPA Compliance (California)
+- Notice of data collection
+- Right to know what data is collected
+- Right to delete personal information
+- Right to opt-out of data sales
+- Non-discrimination for exercising rights
+
+### ADA/WCAG Accessibility Compliance
+- Target: WCAG 2.1 Level AA
+- Keyboard navigation support
+- Screen reader compatibility
+- Color contrast requirements
+- Alt text for images
+- Accessible forms and labels
+- Focus indicators visible
+
+## ADVERTISING COMPLIANCE
+
+### FTC Advertising Guidelines
+- Truthful advertising claims
+- Clear disclosure of material connections
+- Endorsement guidelines compliance
+- Native advertising disclosures
+- Environmental claims substantiation
+
+### Automotive Advertising Standards
+- Accurate vehicle specifications
+- Clear pricing disclosure
+- Terms and conditions accessible
+- Finance advertising compliance
+- Image accuracy requirements
+
+## DATA SECURITY
+
+### Payment Card Industry (PCI) Compliance
+- Secure payment processing
+- Encrypted data transmission
+- Secure data storage
+- Access control measures
+- Regular security assessments
+
+### Website Security Standards
+- HTTPS/TLS 1.3 encryption
+- Secure headers implemented
+- Content Security Policy
+- Regular vulnerability scanning
+- Security incident response plan
+
+## INDUSTRY CERTIFICATIONS
+
+### Business Certifications
+- Authorized DENAGO dealer
+- Authorized Evolution dealer
+- Better Business Bureau (BBB) accreditation (if applicable)
+- State business licensing
+
+### Quality Standards
+- Customer service excellence standards
+- Vehicle quality assurance
+- Delivery service standards
+- Warranty compliance
+
+## STATE-SPECIFIC COMPLIANCE
+
+### All 50 States Coverage
+- State-specific LSV regulations
+- Local business licensing
+- State consumer protection laws
+- State-specific disclosure requirements
+- Vehicle registration requirements by state
+
+### Key Regulatory Variations
+- Speed limit regulations vary by state
+- Street-legal requirements differ
+- Registration requirements vary
+- Insurance requirements vary
+
+## QUALITY ASSURANCE
+
+### Website Quality Checks
+- Cross-browser compatibility testing
+- Mobile responsiveness verification
+- Link validation
+- Form functionality testing
+- Performance monitoring
+
+### Content Quality Standards
+- Accurate product information
+- Current pricing displayed
+- Up-to-date contact information
+- Regular content reviews
+
+## COMPLIANCE CONTACT
+
+For compliance inquiries:
+Phone: 1-844-844-6638
+Email: info@renttoowngolfcarts.com
+Website: https://renttoowngolfcarts.com
+
+## UPDATES
+This compliance documentation is reviewed and updated quarterly.
+Last Review: January 6, 2026
+Next Review: April 6, 2026

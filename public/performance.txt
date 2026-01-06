@@ -1,0 +1,108 @@
+# Performance Optimization Guidelines - Rent To Own Golf Carts
+# Website Performance Best Practices
+# Website: https://renttoowngolfcarts.com
+# Last Updated: 2026-01-06
+
+## PERFORMANCE OPTIMIZATION STANDARDS
+
+### Core Web Vitals Targets
+- Largest Contentful Paint (LCP): < 2.5 seconds
+- First Input Delay (FID): < 100 milliseconds
+- Cumulative Layout Shift (CLS): < 0.1
+- Time to First Byte (TTFB): < 600 milliseconds
+- First Contentful Paint (FCP): < 1.8 seconds
+
+### Mobile-First Indexing Compliance
+- Mobile-responsive design implemented
+- Touch-friendly interface elements
+- Mobile viewport configured correctly
+- No horizontal scrolling on mobile devices
+- Font sizes readable without zooming (16px minimum)
+- Tap targets appropriately sized (48px minimum)
+
+### Page Speed Optimization
+
+#### JavaScript Optimization
+- Code splitting implemented
+- Tree shaking enabled
+- Lazy loading for non-critical scripts
+- Async/defer for third-party scripts
+- Bundle size monitoring
+
+#### CSS Optimization
+- Critical CSS inlined
+- Non-critical CSS deferred
+- Unused CSS removed
+- CSS minification enabled
+- Tailwind CSS purge configured
+
+#### Image Optimization
+- WebP format for supported browsers
+- Responsive images with srcset
+- Lazy loading for below-fold images
+- Image compression (80-85% quality)
+- Appropriate image dimensions
+
+### Caching Strategy
+
+#### Browser Caching
+- Static assets: 1 year cache
+- HTML pages: No cache or short cache
+- API responses: Cache-Control headers set
+
+#### CDN Configuration
+- Static assets served via CDN
+- Edge caching enabled
+- Gzip/Brotli compression
+
+### Resource Loading
+
+#### Critical Path Optimization
+- Inline critical CSS
+- Preload key resources
+- Preconnect to external domains
+- DNS prefetch for third-party services
+
+#### Third-Party Scripts
+- Google Analytics: Async loading
+- Google Tag Manager: Async loading
+- Defer non-essential scripts
+
+## MONITORING AND METRICS
+
+### Performance Monitoring Tools
+- Google PageSpeed Insights
+- Lighthouse audits
+- Web Vitals measurement
+- Real User Monitoring (RUM)
+
+### Performance Budget
+- Total page weight: < 1.5MB
+- JavaScript bundle: < 300KB
+- CSS bundle: < 100KB
+- Hero image: < 200KB
+- Time to Interactive: < 3.5 seconds
+
+## MOBILE PERFORMANCE
+
+### Mobile-Specific Optimizations
+- Touch-optimized interface
+- Reduced image sizes on mobile
+- Simplified navigation
+- Fast tap response
+- Offline capability consideration
+
+### Network Optimization
+- Service worker for caching
+- Network-aware loading
+- Low-data mode support
+
+## AMP CONSIDERATION
+- AMP pages for content-heavy sections if needed
+- AMP Stories for marketing content
+- Core functionality without JavaScript dependency
+
+## CONTACT
+Phone: 1-844-844-6638
+Email: info@renttoowngolfcarts.com
+Website: https://renttoowngolfcarts.com

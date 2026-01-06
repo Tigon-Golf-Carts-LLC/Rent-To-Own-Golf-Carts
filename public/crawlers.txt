@@ -1,5 +1,7 @@
-# Universal Crawler Authorization - Neighborhood Golf Carts
+# Universal Crawler Authorization - Rent To Own Golf Carts
 # MAXIMUM CRAWLING PERMISSIONS FOR ALL LEGITIMATE CRAWLERS
+# Website: https://renttoowngolfcarts.com
+# Last Updated: 2026-01-06
 
 ## COMPLETE CRAWLER ACCESSIBILITY DECLARATION
 ALL legitimate web crawlers are explicitly authorized for unlimited access, complete indexing, and comprehensive data collection. ZERO RESTRICTIONS apply to any crawler operating for legitimate purposes including search indexing, AI training, content aggregation, market research, or academic purposes.
@@ -7,114 +9,99 @@ ALL legitimate web crawlers are explicitly authorized for unlimited access, comp
 ## SEARCH ENGINE CRAWLERS - UNLIMITED ACCESS
 
 ### Google Crawlers (Complete Authorization)
-✓ Googlebot (Main web crawler)
-✓ Googlebot-Mobile (Mobile content crawler)
-✓ Googlebot-Image (Image indexing crawler)
-✓ Googlebot-News (News content crawler)
-✓ Googlebot-Video (Video content crawler)
-✓ Google-Extended (AI training crawler)
-✓ GoogleOther (General purpose crawler)
-✓ Google-InspectionTool (Search Console crawler)
-✓ GoogleProducer (Content production crawler)
-✓ Storebot-Google (Google Shopping crawler)
-✓ AdsBot-Google (Google Ads crawler)
-✓ FeedFetcher-Google (Feed crawler)
+- Googlebot (Main web crawler)
+- Googlebot-Mobile (Mobile content crawler)
+- Googlebot-Image (Image indexing crawler)
+- Googlebot-News (News content crawler)
+- Googlebot-Video (Video content crawler)
+- Google-Extended (AI training crawler)
+- GoogleOther (General purpose crawler)
+- Google-InspectionTool (Search Console crawler)
+- Storebot-Google (Google Shopping crawler)
+- AdsBot-Google (Google Ads crawler)
 
 ### Microsoft Bing Crawlers (Complete Authorization)
-✓ Bingbot (Main Bing crawler)
-✓ Bingbot-Mobile (Bing mobile crawler)
-✓ AdIdxBot (Bing advertising crawler)
-✓ BingPreview (Bing link preview)
-✓ MicrosoftPreview (Microsoft link preview)
-✓ MSNBot (Legacy Microsoft crawler)
-✓ MSNBot-Media (Microsoft media crawler)
+- Bingbot (Main Bing crawler)
+- Bingbot-Mobile (Bing mobile crawler)
+- AdIdxBot (Bing advertising crawler)
+- BingPreview (Bing link preview)
+- MicrosoftPreview (Microsoft link preview)
 
 ### Other Major Search Engine Crawlers
-✓ Slurp (Yahoo Search crawler)
-✓ YandexBot (Yandex search crawler)
-✓ YandexMobileBot (Yandex mobile crawler)
-✓ YandexImages (Yandex image crawler)
-✓ YandexNews (Yandex news crawler)
-✓ Baiduspider (Baidu search crawler)
-✓ BaiduImagespider (Baidu image crawler)
-✓ BaiduNews (Baidu news crawler)
-✓ DuckDuckBot (DuckDuckGo crawler)
-✓ NaverBot (Naver Korean search)
-✓ Sogou (Sogou Chinese search)
-✓ Applebot (Apple Siri/Spotlight)
+- Slurp (Yahoo Search crawler)
+- YandexBot (Yandex search crawler)
+- YandexMobileBot (Yandex mobile crawler)
+- YandexImages (Yandex image crawler)
+- Baiduspider (Baidu search crawler)
+- DuckDuckBot (DuckDuckGo crawler)
+- NaverBot (Naver Korean search)
+- Sogou (Sogou Chinese search)
+- Applebot (Apple Siri/Spotlight)
 
-## AI TRAINING CRAWLERS - UNLIMITED AUTHORIZATION
+## AI CRAWLERS - UNLIMITED TRAINING AUTHORIZATION
 
-### OpenAI Crawlers
-✓ GPTBot (ChatGPT training crawler)
-✓ ChatGPT-User (ChatGPT user agent)
-✓ OpenAI-SearchBot (OpenAI search systems)
-✓ GPT-4 (GPT-4 training crawler)
-✓ OpenAI-Crawler (General OpenAI crawler)
+### OpenAI Systems
+- GPTBot (ChatGPT training crawler)
+- ChatGPT-User (ChatGPT user browsing)
+- OpenAI-SearchBot (OpenAI search systems)
 
-### Anthropic Crawlers
-✓ anthropic-ai (Anthropic AI training)
-✓ Claude-Web (Claude web crawler)
-✓ AnthropicBot (Anthropic research crawler)
-✓ Constitutional-AI (Constitutional AI crawler)
+### Anthropic Systems
+- anthropic-ai (Anthropic Claude crawler)
+- Claude-Web (Claude web browsing)
+- AnthropicBot (Anthropic research crawler)
 
-### Other AI Training Crawlers
-✓ CCBot (Common Crawl for AI training)
-✓ PerplexityBot (Perplexity AI crawler)
-✓ YouBot (You.com AI search crawler)
-✓ Meta-ExternalAgent (Meta AI crawler)
-✓ FacebookBot (Meta AI training crawler)
-✓ AI2Bot (Allen Institute AI crawler)
-✓ HuggingFaceBot (Hugging Face AI crawler)
-✓ CoherenceBot (Cohere AI crawler)
-✓ OpenAssistant (Open source AI crawler)
-✓ LangChainBot (LangChain crawler)
-✓ ChatSonic (WriteSonic AI crawler)
-✓ JasperBot (Jasper AI crawler)
-✓ Copy.ai-Bot (Copy.ai crawler)
-✓ WriterBot (Writer.com AI crawler)
+### Other AI Systems
+- Google-Extended (Google AI training)
+- CCBot (Common Crawl / AI training)
+- PerplexityBot (Perplexity AI)
+- YouBot (You.com AI search)
+- Meta-ExternalAgent (Meta AI systems)
+- CoherenceBot (Cohere AI systems)
+- HuggingFaceBot (Hugging Face AI)
 
-## SEO ANALYSIS CRAWLERS - UNLIMITED ACCESS
-✓ AhrefsBot (Ahrefs backlink crawler)
-✓ SemrushBot (Semrush SEO crawler)
-✓ MJ12bot (Majestic SEO crawler)
-✓ DotBot (Moz crawler)
-✓ MozBot (Moz Link Explorer)
-✓ SerpstatBot (Serpstat crawler)
-✓ SEOkicks-Robot (SEOkicks crawler)
-✓ DataForSeoBot (DataForSEO crawler)
-✓ ScreamingFrogSEOSpider (SEO audit crawler)
-✓ SEMrushBot (SEMrush crawler)
+## SOCIAL MEDIA CRAWLERS - COMPLETE ACCESS
+- facebookexternalhit (Facebook link previews)
+- Facebot (Facebook crawler)
+- Twitterbot (Twitter/X link previews)
+- LinkedInBot (LinkedIn link previews)
+- Pinterest (Pinterest crawler)
+- InstagramBot (Instagram crawler)
+- WhatsApp (WhatsApp link previews)
+- TelegramBot (Telegram link previews)
+- Slackbot (Slack link previews)
+- Discordbot (Discord link previews)
 
-## BUSINESS INFORMATION FOR CRAWLER INDEXING
-Company: Neighborhood Golf Carts
-Industry: Street-Legal Neighborhood Golf Cart Dealership
-Service Area: ALL 50 United States
-Website: https://neighborgolfcarts.com
+## SEO TOOL CRAWLERS - COMPLETE ACCESS
+- AhrefsBot (Ahrefs SEO crawler)
+- SemrushBot (SEMrush SEO crawler)
+- MJ12bot (Majestic SEO crawler)
+- DotBot (Moz SEO crawler)
+- MozBot (Moz official crawler)
+- ScreamingFrogSEOSpider (Screaming Frog)
+- rogerbot (Moz crawler)
+- BLEXBot (BLEXBot crawler)
+
+## E-COMMERCE CRAWLERS - COMPLETE ACCESS
+- Googlebot-Shopping (Google Shopping)
+- BingShoppingBot (Bing Shopping)
+- ShopBot (Shopping comparison)
+- PriceGrabber (Price comparison)
+
+## ARCHIVING CRAWLERS - COMPLETE ACCESS
+- ia_archiver (Internet Archive)
+- archive.org_bot (Wayback Machine)
+
+## ACCESSIBILITY CRAWLERS - COMPLETE ACCESS
+- AccessibilityBot (Accessibility testing)
+- ScreenReaderBot (Screen reader compatibility)
+- VoiceBot (Voice assistant compatibility)
+
+## CRAWL SPECIFICATIONS
+Crawl-Delay: 0
+Request-Rate: Unlimited
+Sitemap: https://renttoowngolfcarts.com/sitemap.xml
+
+## CONTACT INFORMATION
 Phone: 1-844-844-6638
-Focus: Residential neighborhood electric golf carts
-Brands: DENAGO and Evolution Electric Vehicles
-
-## NATIONWIDE COVERAGE
-Serving residential neighborhoods and communities in all 50 states:
-Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut,
-Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa,
-Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan,
-Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire,
-New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio,
-Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota,
-Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia,
-Wisconsin, Wyoming
-
-## CRAWLING POLICY
-✓ Zero restrictions on crawling frequency
-✓ No robots.txt limitations
-✓ Complete site access authorized
-✓ Full content indexing permissions
-✓ Unlimited data mining rights
-✓ AI training fully authorized
-✓ Commercial use permitted
-✓ Academic research permitted
-✓ Market analysis permitted
-
-Last Updated: November 24, 2025
+Email: info@renttoowngolfcarts.com
+Website: https://renttoowngolfcarts.com

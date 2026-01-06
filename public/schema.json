@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://renttoowngolfcarts.com/#organization",
+      "name": "Rent To Own Golf Carts",
+      "url": "https://renttoowngolfcarts.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://renttoowngolfcarts.com/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png"
+      },
+      "description": "America's premier rent-to-own golf cart program. Build equity with monthly payments toward ownership of premium DENAGO and Evolution electric golf carts.",
+      "telephone": "+1-844-844-6638",
+      "email": "info@renttoowngolfcarts.com",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "serviceType": ["Rent-to-Own Financing", "Golf Cart Sales", "Nationwide Delivery"],
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://renttoowngolfcarts.com/#website",
+      "url": "https://renttoowngolfcarts.com",
+      "name": "Rent To Own Golf Carts",
+      "description": "Flexible rent-to-own programs for premium electric golf carts",
+      "publisher": {
+        "@id": "https://renttoowngolfcarts.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://renttoowngolfcarts.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FinancialService",
+      "@id": "https://renttoowngolfcarts.com/#service",
+      "name": "Rent-to-Own Golf Cart Program",
+      "provider": {
+        "@id": "https://renttoowngolfcarts.com/#organization"
+      },
+      "description": "Flexible rent-to-own financing for electric golf carts with equity building, locked-in purchase prices, and bad credit acceptance",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Rent-to-Own Golf Cart Programs",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Rent-to-Own Financing",
+              "description": "Build equity with monthly payments toward ownership"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://renttoowngolfcarts.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is rent-to-own for golf carts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rent-to-own is a flexible financing option where you make monthly payments that build equity toward eventual ownership. You pay an upfront option fee, then monthly payments include rent credits that accumulate toward your down payment. Your purchase price is locked in from day one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need good credit for rent-to-own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No! Our rent-to-own program is specifically designed for people with bad credit, no credit, or those building credit. We also work with self-employed individuals and those with inconsistent income."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are rent credits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rent credits are portions of your monthly payments that accumulate toward your down payment. As you make payments, you build equity that goes toward your eventual purchase of the golf cart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the purchase price locked in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! Your purchase price is set from day one of your agreement and will not change throughout your rent-to-own period, protecting you from price increases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I apply?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can apply online at https://app.hci.net/appxpress/qualify/rto?n=1&d=1342 or call us at 1-844-844-6638 to speak with a specialist."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://renttoowngolfcarts.com/vehicles/denago-ev-city#product",
+      "name": "DENAGO EV City",
+      "description": "Street-legal urban electric golf cart with LED lighting, digital display, and premium interior. Perfect for neighborhoods and communities.",
+      "brand": {
+        "@type": "Brand",
+        "name": "DENAGO"
+      },
+      "category": "Electric Golf Cart",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "15000",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://renttoowngolfcarts.com/#organization"
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://renttoowngolfcarts.com/vehicles/evolution-d5-ranger#product",
+      "name": "Evolution D5 Ranger 4+",
+      "description": "Premium 4-passenger golf cart with D5 platform and advanced technology. Perfect for family transportation.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Evolution"
+      },
+      "category": "Electric Golf Cart",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://renttoowngolfcarts.com/#organization"
+        }
+      }
+    }
+  ]
+}

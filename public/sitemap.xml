@@ -4,482 +4,543 @@
   
   <!-- Homepage - Maximum Priority -->
   <url>
-    <loc>https://neighborgolfcarts.com/</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
+  <!-- Apply Now Page - High Priority -->
+  <url>
+    <loc>https://renttoowngolfcarts.com/apply</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
   <!-- Main Pages -->
   <url>
-    <loc>https://neighborgolfcarts.com/inventory</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/inventory</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <url>
-    <loc>https://neighborgolfcarts.com/showroom</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/showroom</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://neighborgolfcarts.com/services</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/services</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://neighborgolfcarts.com/about</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/rentals</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://renttoowngolfcarts.com/about</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://neighborgolfcarts.com/contact</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/contact</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://neighborgolfcarts.com/financing</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/financing</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- Blog Posts -->
+  <!-- Blog Pages -->
   <url>
-    <loc>https://neighborgolfcarts.com/blog</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/blog</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
+  <!-- Vehicle Pages - DENAGO -->
   <url>
-    <loc>https://neighborgolfcarts.com/blog/best-electric-neighborhood-golf-carts-hilly-terrain</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/denago-ev-city</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/neighborhood-golf-cart-dealers-near-me</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/denago-ev-nomad</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/neighborhood-golf-cart-battery-life-range</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/denago-ev-nomad-xl</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/top-rated-neighborhood-golf-cart-brands-families</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/denago-ev-rover-xl</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/how-to-choose-right-size-neighborhood-golf-cart</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/denago-ev-rover-xl6</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/affordable-street-legal-neighborhood-golf-carts-nationwide</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/denago-ev-rover-xxl</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Vehicle Pages - EVOLUTION -->
+  <url>
+    <loc>https://renttoowngolfcarts.com/vehicles/evolution-d5-ranger-4-plus</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/neighborhood-golf-cart-weather-protection-all-seasons</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/evolution-d5-ranger-6-plus</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/customizing-neighborhood-golf-cart-accessories-upgrades</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/evolution-d5-maverick-4-plus</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/daily-commuting-neighborhood-golf-cart-pros-cons</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/evolution-classic-4-plus</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/blog/neighborhood-golf-cart-maintenance-services-nearby</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://renttoowngolfcarts.com/vehicles/evolution-carrier-6-plus</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
-  <!-- ALL 50 STATE PAGES -->
   <url>
-    <loc>https://neighborgolfcarts.com/locations/alabama-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/vehicles/evolution-d6-max-xt4</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Brand Pages -->
+  <url>
+    <loc>https://renttoowngolfcarts.com/denago</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/alaska-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/evolution</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- State Pages - All 50 States -->
+  <url>
+    <loc>https://renttoowngolfcarts.com/alabama-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/arizona-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/alaska-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/arkansas-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/arizona-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/california-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/arkansas-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/colorado-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/california-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/connecticut-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/colorado-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/delaware-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/connecticut-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/florida-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/delaware-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/georgia-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/florida-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/hawaii-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/georgia-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/idaho-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/hawaii-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/illinois-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/idaho-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/indiana-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/illinois-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/iowa-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/indiana-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/kansas-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/iowa-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/kentucky-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/kansas-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/louisiana-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/kentucky-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/maine-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/louisiana-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/maryland-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/maine-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/massachusetts-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/maryland-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/michigan-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/massachusetts-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/minnesota-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/michigan-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/mississippi-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/minnesota-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/missouri-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/mississippi-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/montana-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/missouri-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/nebraska-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/montana-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/nevada-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/nebraska-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/new-hampshire-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/nevada-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/new-jersey-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/new-hampshire-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/new-mexico-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/new-jersey-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/new-york-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/new-mexico-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/north-carolina-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/new-york-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/north-dakota-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/north-carolina-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/ohio-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/north-dakota-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/oklahoma-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/ohio-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/oregon-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/oklahoma-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/pennsylvania-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/oregon-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/rhode-island-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/pennsylvania-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/south-carolina-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/rhode-island-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/south-dakota-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/south-carolina-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/tennessee-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/south-dakota-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/texas-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/tennessee-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/utah-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/texas-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/vermont-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/utah-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/virginia-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/vermont-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/washington-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/virginia-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/west-virginia-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/washington-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/wisconsin-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/west-virginia-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://neighborgolfcarts.com/locations/wyoming-golf-carts</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://renttoowngolfcarts.com/wisconsin-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://renttoowngolfcarts.com/wyoming-golf-carts</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Policy Pages -->
+  <url>
+    <loc>https://renttoowngolfcarts.com/privacy</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://renttoowngolfcarts.com/terms</loc>
+    <lastmod>2026-01-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 
 </urlset>

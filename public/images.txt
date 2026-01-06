@@ -1,0 +1,97 @@
+# Image Optimization Rules - Rent To Own Golf Carts
+# Standardized Image SEO and Optimization Guidelines
+# Website: https://renttoowngolfcarts.com
+# Last Updated: 2026-01-06
+
+## IMAGE SEO STANDARDS
+
+### Alt Text Guidelines
+All images must include descriptive alt text following these patterns:
+
+#### Vehicle Images
+- Format: "[Brand] [Model] [Color/Feature] electric golf cart"
+- Example: "DENAGO EV City white electric golf cart front view"
+- Example: "Evolution D5 Ranger 6+ family golf cart side profile"
+
+#### Lifestyle Images
+- Format: "[Action/Scene] with [Vehicle Type] in [Location Type]"
+- Example: "Family enjoying ride in electric golf cart through neighborhood"
+- Example: "Couple driving golf cart on beach community road"
+
+#### Logo and Brand Images
+- Format: "Rent To Own Golf Carts [image type]"
+- Example: "Rent To Own Golf Carts company logo"
+- Example: "DENAGO brand logo authorized dealer"
+
+### File Naming Conventions
+- Use lowercase letters
+- Separate words with hyphens (not underscores)
+- Include relevant keywords
+- Keep names concise but descriptive
+
+Examples:
+- denago-ev-city-white-front.webp
+- evolution-d5-ranger-family-cart.webp
+- rent-to-own-golf-cart-hero.webp
+
+### Supported Formats (Priority Order)
+1. WebP (preferred for web)
+2. AVIF (next-generation format)
+3. PNG (for logos and graphics with transparency)
+4. JPEG (for photographs)
+5. SVG (for icons and vector graphics)
+
+### Image Compression Guidelines
+- Maximum file size: 200KB for hero images
+- Maximum file size: 100KB for product images
+- Maximum file size: 50KB for thumbnails
+- Use progressive JPEG for large photos
+- Maintain quality score of 80-85%
+
+### Responsive Image Requirements
+- Provide multiple sizes for responsive design
+- Standard breakpoints: 320px, 768px, 1024px, 1440px, 1920px
+- Use srcset and sizes attributes
+- Implement lazy loading for below-fold images
+
+### Image Dimensions
+- Hero images: 1920x1080 (16:9)
+- Product cards: 800x600 (4:3)
+- Thumbnails: 400x300 (4:3)
+- Gallery images: 1200x800 (3:2)
+- Logo: Variable, max 300px width
+
+## LAZY LOADING IMPLEMENTATION
+All images should implement native lazy loading:
+- Use loading="lazy" attribute
+- Critical above-fold images should use loading="eager"
+- Implement blur placeholder for better UX
+
+## IMAGE SITEMAP COMPLIANCE
+All product and vehicle images should be included in sitemap.xml with:
+- Full URL in <image:loc>
+- Descriptive caption in <image:caption>
+- Title in <image:title>
+
+## VEHICLE IMAGE INVENTORY
+
+### DENAGO Models
+- DENAGO EV City (multiple angles, colors)
+- DENAGO EV Nomad (adventure shots)
+- DENAGO EV Nomad XL (family configurations)
+- DENAGO EV Rover XL (premium features)
+- DENAGO EV Rover XL6 (6-passenger views)
+- DENAGO EV Rover XXL (maximum capacity)
+
+### Evolution Models
+- Evolution D5 Ranger 4+ (premium styling)
+- Evolution D5 Ranger 6+ (extended seating)
+- Evolution D5 Maverick 4+ (sport design)
+- Evolution Classic 4+ (traditional look)
+- Evolution Carrier 6+ (utility features)
+- Evolution D6 Max XT4 (off-road capability)
+
+## CONTACT
+Phone: 1-844-844-6638
+Email: info@renttoowngolfcarts.com
+Website: https://renttoowngolfcarts.com

@@ -1,7 +1,7 @@
 {
-  "name": "Shoreside Golf Carts",
-  "short_name": "Shoreside Golf Carts",
-  "description": "Eastern Coastline's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals Maine to Florida.",
+  "name": "Rent To Own Golf Carts",
+  "short_name": "RTO Golf Carts",
+  "description": "America's premier rent-to-own golf cart program. Build equity with monthly payments toward ownership of premium DENAGO and Evolution electric golf carts. Serving all 50 states.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e2e55",
@@ -13,34 +13,34 @@
   
   "icons": [
     {
-      "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+      "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+      "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+      "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
       "sizes": "144x144",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+      "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
       "sizes": "96x96",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+      "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
       "sizes": "72x72",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+      "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
       "sizes": "48x48",
       "type": "image/png"
     }
@@ -48,37 +48,25 @@
   
   "shortcuts": [
     {
+      "name": "Apply Now",
+      "short_name": "Apply",
+      "description": "Apply for our rent-to-own program",
+      "url": "/apply",
+      "icons": [
+        {
+          "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
       "name": "Browse Inventory",
       "short_name": "Inventory",
-      "description": "View our complete selection of DENAGO and Evolution golf carts",
+      "description": "View our selection of DENAGO and Evolution golf carts",
       "url": "/inventory",
       "icons": [
         {
-          "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
-          "sizes": "96x96"
-        }
-      ]
-    },
-    {
-      "name": "Visit Showroom",
-      "short_name": "Showroom",
-      "description": "Find our Eastern Coastline showroom locations and contact information",
-      "url": "/showroom",
-      "icons": [
-        {
-          "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
-          "sizes": "96x96"
-        }
-      ]
-    },
-    {
-      "name": "Golf Cart Rentals",
-      "short_name": "Rentals",
-      "description": "Rent golf carts for Eastern Coastline beach destinations",
-      "url": "/rentals",
-      "icons": [
-        {
-          "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+          "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
           "sizes": "96x96"
         }
       ]
@@ -86,11 +74,11 @@
     {
       "name": "Contact Us",
       "short_name": "Contact",
-      "description": "Call 1-844-844-6638 or contact us for sales and service",
+      "description": "Get in touch with our team",
       "url": "/contact",
       "icons": [
         {
-          "src": "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+          "src": "/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png",
           "sizes": "96x96"
         }
       ]
@@ -98,61 +86,20 @@
   ],
   
   "categories": [
-    "automotive",
-    "business",
     "shopping",
-    "travel"
+    "finance",
+    "lifestyle"
   ],
   
-  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
-  
-  "related_applications": [],
   "prefer_related_applications": false,
   
-  "edge_side_panel": {
-    "preferred_width": 400
-  },
+  "screenshots": [],
   
-  "launch_handler": {
-    "route_to": "auto"
-  },
-  
-  "scope_extensions": [
-    {"origin": "https://www.shoresidegolfcarts.com"},
-    {"origin": "https://shoresidegolfcarts.com"}
-  ],
-  
-  "protocol_handlers": [
-    {
-      "protocol": "web+golfcart",
-      "url": "/vehicle/%s"
-    }
-  ],
-  
-  "share_target": {
-    "action": "/contact",
-    "method": "GET",
-    "params": {
-      "title": "subject",
-      "text": "message",
-      "url": "url"
-    }
-  },
-  
-  "screenshots": [
-    {
-      "src": "/attached_assets/a-photograph-of-a-modern-golf-cart-deale_9KgglZ9VRFSOpjjp3ewMxA_eJnoFKA0TtWJ--h6aqGbvw_1755541056711.jpeg",
-      "sizes": "1920x1080",
-      "type": "image/jpeg",
-      "form_factor": "wide",
-      "label": "Shoreside Golf Carts Showroom"
-    },
-    {
-      "src": "/attached_assets/a-photograph-of-a-modern-golf-cart-deale_BmkjJPKgRKmt_qykvK10yQ_qUKFPYosR52Nhi9vhPGJ5A_1755541056711.jpeg",
-      "sizes": "750x1334",
-      "type": "image/jpeg",
-      "form_factor": "narrow",
-      "label": "Mobile Golf Cart Shopping Experience"
-    }
+  "features": [
+    "Rent-to-Own Financing",
+    "Bad Credit Accepted",
+    "Locked Purchase Prices",
+    "Nationwide Delivery",
+    "Premium Golf Carts"
   ]
 }

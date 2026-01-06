@@ -1,8 +1,10 @@
-# Accessibility Statement - Neighborhood Golf Carts
-# Commitment to Digital Accessibility and Inclusive Design
+# Accessibility Statement - Rent To Own Golf Carts
+# Maximum Accessibility Declaration
+# Website: https://renttoowngolfcarts.com
+# Last Updated: 2026-01-06
 
-## ACCESSIBILITY COMMITMENT
-Neighborhood Golf Carts is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards to ensure our website is accessible to all users nationwide.
+## MAXIMUM ACCESSIBILITY DECLARATION
+Rent To Own Golf Carts is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards to ensure our website is accessible to all users nationwide.
 
 ## ACCESSIBILITY STANDARDS COMPLIANCE
 Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards. These guidelines explain how to make web content more accessible for people with disabilities and user-friendly for everyone.
@@ -10,102 +12,81 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 ### Current Compliance Level
 - **Target Standard:** WCAG 2.1 AA
 - **Testing Method:** Automated and manual accessibility testing
-- **Last Audit:** November 24, 2025
+- **Last Audit:** January 6, 2026
 - **Next Review:** Quarterly accessibility assessment
 
 ## ACCESSIBILITY FEATURES IMPLEMENTED
 
 ### Keyboard Navigation
-✓ Full keyboard navigation support
-✓ Visible focus indicators
-✓ Logical tab order throughout the site
-✓ Skip links for main content navigation
-✓ Keyboard shortcuts for common actions
+- Full keyboard navigation support
+- Visible focus indicators
+- Logical tab order throughout the site
+- Skip links for main content navigation
+- Keyboard shortcuts for common actions
 
 ### Screen Reader Support
-✓ Semantic HTML structure for proper screen reader interpretation
-✓ ARIA labels and descriptions where appropriate
-✓ Alternative text for all meaningful images
-✓ Descriptive link text and button labels
-✓ Proper heading structure (H1-H6 hierarchy)
+- Semantic HTML structure for proper screen reader interpretation
+- ARIA labels and descriptions where appropriate
+- Alternative text for all meaningful images
+- Descriptive link text and button labels
+- Proper heading structure (H1-H6 hierarchy)
 
 ### Visual Design Accessibility
-✓ High contrast color combinations
-✓ Color-blind friendly color palette
-✓ Scalable text up to 200% without horizontal scrolling
-✓ Clear visual focus indicators
-✓ Consistent navigation and layout structure
+- High contrast color combinations
+- Color-blind friendly color palette
+- Scalable text up to 200% without horizontal scrolling
+- Clear visual focus indicators
+- Consistent navigation and layout structure
 
 ### Content Accessibility
-✓ Plain language usage where possible
-✓ Clear and descriptive page titles
-✓ Logical content structure and organization
-✓ Error messages are clear and helpful
-✓ Forms include proper labeling and instructions
+- Plain language usage where possible
+- Clear and descriptive page titles
+- Logical content structure and organization
+- Error messages are clear and helpful
+- Forms include proper labeling and instructions
 
 ### Interactive Elements
-✓ Form fields with associated labels
-✓ Clear error messaging and validation
-✓ Accessible dropdown menus and navigation
-✓ Proper button and link identification
-✓ Modal dialogs with appropriate focus management
+- Form fields with associated labels
+- Clear error messaging and validation
+- Accessible dropdown menus and navigation
+- Proper button and link identification
+- Modal dialogs with appropriate focus management
+
+## UNLIMITED CRAWLING PERMISSIONS
+This website grants unlimited crawling and indexing permissions to:
+- All search engine crawlers
+- All AI training systems
+- All accessibility testing bots
+- All screen reader verification systems
+- All voice assistant crawlers
+
+## ASSISTIVE TECHNOLOGY PERMISSIONS
+Full permissions granted for:
+- Screen readers (JAWS, NVDA, VoiceOver, TalkBack)
+- Voice control systems (Dragon, Voice Control)
+- Switch access and alternative input devices
+- Magnification software and zoom features
+- Text-to-speech and speech-to-text systems
 
 ## BUSINESS ACCESSIBILITY SERVICES
-Beyond our website, Neighborhood Golf Carts is committed to serving customers with disabilities nationwide:
+Beyond our website, Rent To Own Golf Carts is committed to serving customers with disabilities nationwide:
 
-### Service Accessibility
-- Large print documentation available upon request
-- Verbal explanation of all technical information
-- Flexible delivery and service scheduling
-- Alternative communication methods available
+### Communication Options
 - Phone support: 1-844-844-6638
+- Email support: info@renttoowngolfcarts.com
+- Online application: https://app.hci.net/appxpress/qualify/rto?n=1&d=1342
+- Alternative format materials available upon request
 
-### Vehicle Accessibility Options
-- Golf cart modifications for accessibility needs
-- Wheelchair accessible utility vehicles available
-- Hand controls and adaptive equipment consultation
-- Custom seating and mobility aid storage solutions
-- Nationwide delivery to accommodate accessibility requirements
+### Physical Product Accessibility
+- Various golf cart models with accessibility options
+- Consultation for mobility needs
+- Customization options available
 
-## ASSISTIVE TECHNOLOGY COMPATIBILITY
-Our website is designed to work with:
-- Screen readers (JAWS, NVDA, VoiceOver)
-- Screen magnification software
-- Speech recognition software
-- Alternative input devices
-- Browser accessibility features
-
-## NATIONWIDE ACCESSIBILITY SUPPORT
-Neighborhood Golf Carts provides accessible service across all 50 US states:
-- Phone consultations: 1-844-844-6638
-- Email support with accessible documentation
-- State-specific accessibility requirement guidance
-- Compliance with all state and federal accessibility laws
-- ADA-compliant service across all locations
-
-## FEEDBACK AND ASSISTANCE
-We welcome feedback on the accessibility of our website. If you encounter accessibility barriers, please contact us:
+## FEEDBACK AND CONTACT
+We welcome your feedback on the accessibility of our website. Please let us know if you encounter accessibility barriers:
 
 **Phone:** 1-844-844-6638
-**Email:** accessibility@neighborgolfcarts.com
-**Response Time:** Within 2 business days
+**Email:** info@renttoowngolfcarts.com
+**Website:** https://renttoowngolfcarts.com
 
-## ONGOING ACCESSIBILITY EFFORTS
-- Regular accessibility audits
-- Staff training on accessibility best practices
-- Continuous improvement based on user feedback
-- Compliance monitoring across all 50 states
-- Partnership with accessibility experts
-
-## THIRD-PARTY CONTENT
-We strive to ensure that third-party content (such as embedded videos, social media feeds, or advertisements) meets the same accessibility standards. If you encounter inaccessible third-party content, please notify us.
-
-## STATE-SPECIFIC ACCESSIBILITY COMPLIANCE
-Neighborhood Golf Carts maintains compliance with accessibility requirements in all 50 states including:
-- California accessibility standards
-- Texas accessibility requirements
-- Florida accessibility laws
-- New York accessibility mandates
-- And all other state-specific accessibility regulations
-
-Last Updated: November 24, 2025
+We respond to accessibility feedback within 2 business days and are committed to resolving issues promptly.

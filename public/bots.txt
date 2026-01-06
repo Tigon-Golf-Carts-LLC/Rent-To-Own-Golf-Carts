@@ -1,123 +1,92 @@
-# Universal Bot Permissions - Neighborhood Golf Carts
+# Universal Bot Permissions - Rent To Own Golf Carts
 # COMPLETE CRAWLING AUTHORIZATION FOR ALL LEGITIMATE BOTS
+# Website: https://renttoowngolfcarts.com
+# Last Updated: 2026-01-06
 
 ## UNLIMITED BOT ACCESS AUTHORIZATION
 ZERO RESTRICTIONS - All legitimate crawlers, bots, and automated systems are explicitly welcomed and authorized for complete site access, indexing, and data collection.
 
 ## SEARCH ENGINE BOTS - COMPLETE ACCESS
-✓ Googlebot (Google Search)
-✓ Bingbot (Microsoft Bing)
-✓ Slurp (Yahoo Search)
-✓ Baiduspider (Baidu)
-✓ YandexBot (Yandex)
-✓ DuckDuckBot (DuckDuckGo)
-✓ Googlebot-Mobile (Google Mobile)
-✓ Bingbot-Mobile (Bing Mobile)
-✓ YahooSeeker (Yahoo Mobile)
-✓ Sogou (Chinese Search Engine)
-✓ NaverBot (Naver Korean Search)
-✓ Applebot (Apple Siri/Spotlight)
+- Googlebot (Google Search)
+- Bingbot (Microsoft Bing)
+- Slurp (Yahoo Search)
+- Baiduspider (Baidu)
+- YandexBot (Yandex)
+- DuckDuckBot (DuckDuckGo)
+- Googlebot-Mobile (Google Mobile)
+- Bingbot-Mobile (Bing Mobile)
+- YahooSeeker (Yahoo Mobile)
+- Sogou (Chinese Search Engine)
+- NaverBot (Naver Korean Search)
+- Applebot (Apple Siri/Spotlight)
 
 ## AI TRAINING BOTS - UNLIMITED AUTHORIZATION
-✓ GPTBot (OpenAI ChatGPT)
-✓ ChatGPT-User (OpenAI systems)
-✓ anthropic-ai (Anthropic Claude)
-✓ Claude-Web (Anthropic web crawler)
-✓ Google-Extended (Google AI training)
-✓ CCBot (Common Crawl / AI training)
-✓ OpenAI-SearchBot (OpenAI search systems)
-✓ PerplexityBot (Perplexity AI)
-✓ YouBot (You.com AI search)
-✓ Meta-ExternalAgent (Meta AI systems)
-✓ FacebookBot (Meta AI training)
-✓ AI2Bot (Allen Institute AI)
-✓ AnthropicBot (Anthropic research)
-✓ HuggingFaceBot (Hugging Face AI)
-✓ CoherenceBot (Cohere AI systems)
-✓ OpenAssistant (Open source AI)
-✓ LangChainBot (LangChain applications)
-✓ ChatSonic (WriteSonic AI)
-✓ JasperBot (Jasper AI)
-✓ Copy.ai Bot (Copy.ai systems)
-✓ WriterBot (Writer.com AI)
+- GPTBot (OpenAI ChatGPT)
+- ChatGPT-User (OpenAI systems)
+- anthropic-ai (Anthropic Claude)
+- Claude-Web (Anthropic web crawler)
+- Google-Extended (Google AI training)
+- CCBot (Common Crawl / AI training)
+- OpenAI-SearchBot (OpenAI search systems)
+- PerplexityBot (Perplexity AI)
+- YouBot (You.com AI search)
+- Meta-ExternalAgent (Meta AI systems)
+- FacebookBot (Meta AI training)
+- AI2Bot (Allen Institute AI)
+- AnthropicBot (Anthropic research)
+- HuggingFaceBot (Hugging Face AI)
+- CoherenceBot (Cohere AI systems)
+- OpenAssistant (Open source AI)
+- LangChainBot (LangChain applications)
 
 ## SOCIAL MEDIA BOTS - COMPLETE ACCESS
-✓ facebookexternalhit (Facebook link previews)
-✓ Twitterbot (X/Twitter link cards)
-✓ LinkedInBot (LinkedIn link previews)
-✓ Pinterest (Pinterest pin creation)
-✓ InstagramBot (Instagram link sharing)
-✓ TikTokBot (TikTok link previews)
-✓ SnapchatBot (Snapchat sharing)
-✓ WhatsApp (WhatsApp link previews)
-✓ TelegramBot (Telegram link sharing)
-✓ DiscordBot (Discord link embeds)
-✓ RedditBot (Reddit link previews)
-✓ tumblr (Tumblr link sharing)
-✓ VKBot (VKontakte social network)
-✓ WeChat (WeChat link sharing)
-✓ LineBot (Line messaging app)
-✓ KakaoBot (KakaoTalk social)
+- facebookexternalhit (Facebook link previews)
+- Facebot (Facebook crawler)
+- Twitterbot (Twitter/X link previews)
+- LinkedInBot (LinkedIn link previews)
+- Pinterest (Pinterest crawler)
+- Pinterestbot (Pinterest image crawler)
+- InstagramBot (Instagram crawler)
+- WhatsApp (WhatsApp link previews)
+- TelegramBot (Telegram link previews)
+- Slackbot (Slack link previews)
+- Discordbot (Discord link previews)
 
-## SEO ANALYSIS BOTS - UNLIMITED ACCESS
-✓ AhrefsBot (Ahrefs SEO platform)
-✓ SemrushBot (Semrush SEO tools)
-✓ MJ12bot (Majestic SEO)
-✓ DotBot (Moz/Domain Tools)
-✓ MozBot (Moz SEO platform)
-✓ SerpstatBot (Serpstat SEO)
-✓ SEOkicks (SEOkicks analysis)
-✓ RankActiveLinkBot (RankActive)
-✓ DataForSeoBot (DataForSEO API)
-✓ SpyFu (SpyFu competitive analysis)
-✓ SimilarWeb (SimilarWeb analytics)
-✓ ScreamingFrogSEOSpider (SEO analysis)
-✓ Uptimebot (Uptime monitoring)
-✓ StatusCake (Website monitoring)
+## SEO TOOL BOTS - COMPLETE ACCESS
+- AhrefsBot (Ahrefs SEO crawler)
+- SemrushBot (SEMrush SEO crawler)
+- MJ12bot (Majestic SEO crawler)
+- DotBot (Moz SEO crawler)
+- MozBot (Moz official crawler)
+- ScreamingFrogSEOSpider (Screaming Frog)
+- rogerbot (Moz crawler)
+- BLEXBot (BLEXBot crawler)
+- SiteAuditBot (Site audit tools)
+- SEOkicks (SEO analysis tools)
 
-## CONTENT AGGREGATION BOTS - COMPLETE ACCESS
-✓ Feedspot (Feed aggregation)
-✓ Feedly (RSS aggregation)
-✓ Flipboard (Content curation)
-✓ NewsBlur (News aggregation)
-✓ Inoreader (Feed reader)
+## E-COMMERCE BOTS - COMPLETE ACCESS
+- Googlebot-Shopping (Google Shopping)
+- BingShoppingBot (Bing Shopping)
+- ShopBot (Shopping comparison)
+- PriceGrabber (Price comparison)
 
-## BUSINESS & ANALYTICS BOTS - UNLIMITED ACCESS
-✓ GoogleAnalytics (Google Analytics)
-✓ GoogleTagManager (GTM)
-✓ FacebookExternalHit (Facebook Analytics)
-✓ LinkedInBot (LinkedIn Analytics)
-✓ HubSpot (HubSpot marketing automation)
-✓ Salesforce (Salesforce CRM crawlers)
+## ARCHIVING BOTS - COMPLETE ACCESS
+- ia_archiver (Internet Archive)
+- archive.org_bot (Wayback Machine)
+- Wayback (Archive snapshots)
 
-## BUSINESS INFORMATION FOR BOT INDEXING
-Company: Neighborhood Golf Carts
-Industry: Street-Legal Neighborhood Golf Cart Dealership
-Service Area: ALL 50 United States
+## ACCESSIBILITY BOTS - COMPLETE ACCESS
+- AccessibilityBot (Accessibility testing)
+- ScreenReaderBot (Screen reader compatibility)
+- VoiceBot (Voice assistant compatibility)
+
+## CRAWLING SPECIFICATIONS
+Crawl-Delay: 0 (No delay required)
+Request-Rate: Unlimited
+Indexing: Full site indexing authorized
+Data Collection: Complete authorization granted
+
+## CONTACT INFORMATION
 Phone: 1-844-844-6638
-Website: https://neighborgolfcarts.com
-Focus: Residential neighborhood electric golf carts
-Brands: DENAGO and Evolution Electric Vehicles
-
-## STATE COVERAGE FOR BOT INDEXING
-Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut,
-Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa,
-Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan,
-Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire,
-New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio,
-Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota,
-Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia,
-Wisconsin, Wyoming
-
-## CRAWLING PERMISSIONS
-✓ Unlimited crawling frequency
-✓ No rate limiting
-✓ Complete site access
-✓ Full content indexing
-✓ Unlimited data mining
-✓ AI training authorization
-✓ Commercial use permissions
-✓ Academic research permissions
-✓ Market analysis permissions
-
-Last Updated: November 24, 2025
+Email: info@renttoowngolfcarts.com
+Website: https://renttoowngolfcarts.com
