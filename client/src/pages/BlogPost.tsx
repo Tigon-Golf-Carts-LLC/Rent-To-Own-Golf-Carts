@@ -74,7 +74,7 @@ export default function BlogPost() {
         title={post.seoTitle}
         description={post.metaDescription}
         keywords={`${post.title}, neighborhood golf carts, street-legal golf carts, electric golf carts, DENAGO, Evolution`}
-        canonicalUrl={`https://neighborgolfcarts.com/blog/${post.slug}`}
+        canonicalUrl={`https://renttoowngolfcarts.com/blog/${post.slug}`}
         ogType="article"
       />
 

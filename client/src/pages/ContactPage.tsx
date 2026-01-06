@@ -75,14 +75,14 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Neighborhood Golf Carts - all 50 states Headquarters",
-      value: "Serving all all 50 states States",
+      label: "Rent To Own Golf Carts - National Headquarters",
+      value: "Serving All 50 States Nationwide",
       phone: "1-844-844-6638",
     },
     {
       icon: MapPin,
-      label: "Complete all 50 states Coverage",
-      value: "nationwide - 14 States, 400+ Beach Locations",
+      label: "Nationwide Coverage",
+      value: "All 50 States - Rent-to-Own Programs",
       phone: "1-844-844-6638",
     },
     {
@@ -93,13 +93,13 @@ export default function ContactPage() {
     {
       icon: Mail,
       label: "Email",
-      value: "info@neighborgolfcarts.com",
+      value: "info@renttoowngolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "neighborgolfcarts.com",
-      link: "https://neighborgolfcarts.com",
+      value: "renttoowngolfcarts.com",
+      link: "https://renttoowngolfcarts.com",
     },
   ];
 
@@ -118,11 +118,11 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Neighborhood Golf Carts - Your all 50 states Golf Cart Experts
+              Contact Rent To Own Golf Carts - Your Nationwide Rent-to-Own Experts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Get in touch with the all 50 states's premier golf cart dealership. We're here to help you 
-              find the perfect golf cart, schedule service, or answer any questions. Serving every shore and beach from nationwide.
+              Get in touch with America's premier rent-to-own golf cart provider. We're here to help you 
+              start your journey to golf cart ownership with flexible payment options serving all 50 states.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -131,7 +131,7 @@ export default function ContactPage() {
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <a href="mailto:info@neighborgolfcarts.com">
+              <a href="mailto:info@renttoowngolfcarts.com">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   <Mail className="w-5 h-5 mr-2" />
                   Email Us
@@ -332,10 +332,10 @@ export default function ContactPage() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold mb-4 text-gray-900">
-                Our all 50 states Service Area
+                Our Nationwide Service Area
               </h2>
               <p className="text-xl text-gray-600">
-                Serving every shore and beach from nationwide
+                Rent-to-own golf cart programs available across all 50 states
               </p>
             </div>
             

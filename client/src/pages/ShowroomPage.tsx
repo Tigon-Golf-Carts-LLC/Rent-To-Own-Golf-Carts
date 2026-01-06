@@ -253,7 +253,7 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("showroom")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Neighborhood Golf Carts all 50 states Showroom
+            Rent To Own Golf Carts all 50 states Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Visit our premier Neptune City, New Jersey showroom featuring the complete lineup of DENAGO and EVOLUTION electric vehicles. 

@@ -9,13 +9,13 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Neighborhood Golf Carts",
+      "name": "Rent To Own Golf Carts",
       "description": "Premier golf cart dealership specializing in street-legal electric golf carts for neighborhoods, sales, service, rentals, and financing serving all 50 states across the United States.",
-      "url": "https://neighborgolfcarts.com",
-      "logo": "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
-      "image": "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+      "url": "https://renttoowngolfcarts.com",
+      "logo": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
+      "image": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
       "telephone": "1-844-844-6638",
-      "email": "info@neighborgolfcarts.com",
+      "email": "info@renttoowngolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "642 NJ-35",
@@ -132,7 +132,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "provider": {
           "@type": "Organization",
-          "name": "Neighborhood Golf Carts"
+          "name": "Rent To Own Golf Carts"
         }
       } as any;
     }

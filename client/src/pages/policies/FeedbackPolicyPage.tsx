@@ -65,7 +65,7 @@ export default function FeedbackPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">How to Provide Feedback</h2>
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Direct Communication Channels</h3>
               <ul className="list-disc pl-6 mb-6">
-                <li><strong>Email:</strong> info@lackawannagolfcarts.com</li>
+                <li><strong>Email:</strong> info@renttoowngolfcarts.com</li>
                 <li><strong>Phone:</strong> 1-844-844-6638</li>
                 <li><strong>In-Person:</strong> Any TIGON Golf Carts location</li>
                 <li><strong>Mail:</strong> Written feedback to our business addresses</li>
@@ -189,10 +189,10 @@ export default function FeedbackPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Customer Feedback Department</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@lackawannagolfcarts.com</p>
+                <p className="mb-2">Email: info@renttoowngolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
-                <p className="mb-2">Website: lackawannagolfcarts.com</p>
+                <p className="mb-2">Website: renttoowngolfcarts.com</p>
                 <p>We appreciate your feedback and look forward to serving you better!</p>
               </div>
             </div>

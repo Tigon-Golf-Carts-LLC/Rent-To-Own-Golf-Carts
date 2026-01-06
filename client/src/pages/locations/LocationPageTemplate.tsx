@@ -47,10 +47,10 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
   return (
     <>
       <SEOHead 
-        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals | Neighborhood Golf Carts`}
-        description={`Professional golf cart sales, rentals, and service in ${name}. DENAGO and EVOLUTION electric vehicles with expert service from Neighborhood Golf Carts.`}
-        keywords={`${name} golf carts, ${slug} golf cart sales, beach golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, Shoreside golf carts`}
-        canonicalUrl={`https://neighborgolfcarts.com${municipality.url}`}
+        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals | Rent To Own Golf Carts`}
+        description={`Professional golf cart sales, rentals, and service in ${name}. DENAGO and EVOLUTION electric vehicles with expert service from Rent To Own Golf Carts.`}
+        keywords={`${name} golf carts, ${slug} golf cart sales, beach golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, Rent To Own golf carts`}
+        canonicalUrl={`https://renttoowngolfcarts.com${municipality.url}`}
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
         ogType="website"
       />
@@ -70,7 +70,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}. Your trusted Neighborhood Golf Carts specialists serving the all 50 states.
+              in {name}. Your trusted Rent To Own Golf Carts specialists serving the all 50 states.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -153,7 +153,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                        <p className="text-gray-600">info@renttoowngolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -232,7 +232,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, Delaware - Delaware Golf Carts Service Area`}
+                  title={`Map of ${name}, Delaware - Rent To Own Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -246,7 +246,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Delaware Golf Carts today for expert golf cart sales, rentals, and service 
+              Contact Rent To Own Golf Carts today for expert golf cart sales, rentals, and service 
               throughout {name} and all of Delaware.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

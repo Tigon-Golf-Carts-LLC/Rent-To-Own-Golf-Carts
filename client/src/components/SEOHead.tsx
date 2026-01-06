@@ -16,7 +16,7 @@ export default function SEOHead({
   keywords = "golf carts, Sussex County, electric golf carts, golf cart sales, golf cart service, Rehoboth Beach golf carts, Delaware golf carts", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+  ogImage = "/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -61,23 +61,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png");
+      existingFavicon.setAttribute("href", "/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png";
+      favicon.href = "/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Shoreside Golf Carts (1)_1756300346412.png";
+      appleIcon.href = "/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -97,8 +97,8 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", ogImage || "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png");
-    updateOGTag("og:site_name", "Neighborhood Golf Carts");
+    updateOGTag("og:image", ogImage || "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png");
+    updateOGTag("og:site_name", "Rent To Own Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -120,16 +120,16 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://neighborgolfcarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@neighborgolfcarts");
-    updateTwitterTag("twitter:creator", "@neighborgolfcarts");
+    updateTwitterTag("twitter:image", `https://renttoowngolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:site", "@renttoowngolfcarts");
+    updateTwitterTag("twitter:creator", "@renttoowngolfcarts");
 
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Neighborhood Golf Carts - ${townName}`,
+        "name": `Rent To Own Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",
@@ -138,10 +138,10 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@neighborgolfcarts.com",
+        "email": "info@renttoowngolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
-        "image": `https://neighborgolfcarts.com${ogImage}`,
+        "logo": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
+        "image": `https://renttoowngolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {

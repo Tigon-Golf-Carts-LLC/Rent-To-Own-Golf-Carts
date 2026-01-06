@@ -1,5 +1,5 @@
-// Neighborhood Golf Carts - Professional Showroom Background Images
-// 9 new professional NGC showroom images for dynamic backgrounds
+// Rent To Own Golf Carts - Professional Showroom Background Images
+// 9 new professional showroom images for dynamic backgrounds
 
 import image1 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood_1764084707794.jpeg";
 import image2 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood- 2_1764084707795.jpeg";
@@ -25,22 +25,22 @@ export const backgroundImages = [
 
 // Page-specific background image assignments for consistency
 export const pageBackgrounds = {
-  home: image1,           // NGC professional showroom scene for homepage
-  inventory: image2,      // NGC showroom display area
-  rentals: image3,        // NGC customer service area
-  services: image4,       // NGC professional service desk
-  about: image5,          // NGC welcoming showroom scene
-  contact: image6,        // NGC customer reception area
-  showroom: image7,       // NGC premium showroom interior
-  denago: image8,         // NGC showroom for Denago vehicles
-  evolution: image9,      // NGC showroom for Evolution vehicles
-  vehicle: image3,        // NGC individual vehicle display
-  vehicleDetail: image7,  // NGC premium vehicle showcase
-  counties: image2,       // NGC showroom for county/state pages
-  locations: image6,      // NGC showroom for location pages
-  financing: image4,      // NGC showroom for financing pages
-  policies: image5,       // NGC showroom for policy pages
-  default: image1,        // NGC main showroom scene as fallback
+  home: image1,           // Professional showroom scene for homepage
+  inventory: image2,      // Showroom display area
+  rentals: image3,        // Customer service area
+  services: image4,       // Professional service desk
+  about: image5,          // Welcoming showroom scene
+  contact: image6,        // Customer reception area
+  showroom: image7,       // Premium showroom interior
+  denago: image8,         // Showroom for Denago vehicles
+  evolution: image9,      // Showroom for Evolution vehicles
+  vehicle: image3,        // Individual vehicle display
+  vehicleDetail: image7,  // Premium vehicle showcase
+  counties: image2,       // Showroom for county/state pages
+  locations: image6,      // Showroom for location pages
+  financing: image4,      // Showroom for financing pages
+  policies: image5,       // Showroom for policy pages
+  default: image1,        // Main showroom scene as fallback
 };
 
 // Function to get background image for a specific page

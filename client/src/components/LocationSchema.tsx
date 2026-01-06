@@ -19,13 +19,13 @@ export default function LocationSchema({
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Delaware Golf Carts - ${municipalityName} ${municipalityType}`,
+      "name": `Rent To Own Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Delaware. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://delawaregolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
-      "image": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
+      "url": `https://renttoowngolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "logo": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts_logo.png",
+      "image": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts_logo.png",
       "telephone": "1-844-844-6638",
-      "email": "info@delawaregolfcarts.com",
+      "email": "info@renttoowngolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,
@@ -97,7 +97,7 @@ export default function LocationSchema({
         "@type": ["LocalBusiness", "RentalCarAgency"],
         "name": `Golf Cart Rentals - ${municipalityName} ${municipalityType}`,
         "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Montgomery County. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
-        "url": `https://delawaregolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
+        "url": `https://renttoowngolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `Golf Cart Rental Services in ${municipalityName} ${municipalityType}`,

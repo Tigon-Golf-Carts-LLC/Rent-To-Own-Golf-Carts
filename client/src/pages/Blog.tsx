@@ -42,7 +42,7 @@ export default function Blog() {
         title="Neighborhood Golf Cart Blog | Expert Tips, Reviews & Guides"
         description="Expert insights on neighborhood golf carts, buying guides, maintenance tips, and industry news. Serving customers across all 50 states with professional advice and reviews."
         keywords="golf cart blog, neighborhood golf cart tips, golf cart reviews, electric golf cart guides, street-legal golf cart news"
-        canonicalUrl="https://neighborgolfcarts.com/blog"
+        canonicalUrl="https://renttoowngolfcarts.com/blog"
         ogType="website"
       />
 

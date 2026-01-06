@@ -86,8 +86,8 @@ export default function VehicleDetailPage({
           description: seoDescription,
           url: canonicalUrl,
           breadcrumbs: [
-            { name: "Home", url: "https://neighborgolfcarts.com/" },
-            { name: "Inventory", url: "https://neighborgolfcarts.com/inventory" },
+            { name: "Home", url: "https://renttoowngolfcarts.com/" },
+            { name: "Inventory", url: "https://renttoowngolfcarts.com/inventory" },
             { name: vehicleName, url: canonicalUrl }
           ],
           vehicleName,

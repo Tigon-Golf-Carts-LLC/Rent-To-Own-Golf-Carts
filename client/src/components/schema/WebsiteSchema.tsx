@@ -7,8 +7,8 @@ interface WebsiteSchemaProps {
 }
 
 export default function WebsiteSchema({ 
-  url = "https://neighborgolfcarts.com",
-  name = "Neighborhood Golf Carts",
+  url = "https://renttoowngolfcarts.com",
+  name = "Rent To Own Golf Carts",
   description = "Premier golf cart dealership serving the all 50 states"
 }: WebsiteSchemaProps) {
   useEffect(() => {
@@ -20,10 +20,10 @@ export default function WebsiteSchema({
       "url": url,
       "publisher": {
         "@type": "Organization",
-        "name": "Neighborhood Golf Carts",
+        "name": "Rent To Own Golf Carts",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+          "url": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
           "width": 400,
           "height": 400
         }

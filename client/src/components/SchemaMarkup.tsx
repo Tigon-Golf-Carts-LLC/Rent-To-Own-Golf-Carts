@@ -15,16 +15,16 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Neighborhood Golf Carts",
+  "name": "Rent To Own Golf Carts",
   "alternateName": "NGC",
   "description": "Premier golf cart dealer serving all 50 states specializing in street-legal DENAGO and EVOLUTION electric golf carts for neighborhoods with sales, service, and rentals.",
-  "url": "https://neighborgolfcarts.com",
-  "logo": "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+  "url": "https://renttoowngolfcarts.com",
+  "logo": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
   "image": [
-    "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png"
+    "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png"
   ],
   "telephone": "1-844-844-6638",
-  "email": "info@neighborgolfcarts.com",
+  "email": "info@renttoowngolfcarts.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "642 NJ-35",
@@ -51,8 +51,8 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Street-legal golf carts for neighborhoods nationwide",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/neighborgolfcarts",
-    "https://www.instagram.com/neighborgolfcarts"
+    "https://www.facebook.com/renttoowngolfcarts",
+    "https://www.instagram.com/renttoowngolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -86,12 +86,12 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://neighborgolfcarts.com/#localbusiness",
-  "name": "Neighborhood Golf Carts",
+  "@id": "https://renttoowngolfcarts.com/#localbusiness",
+  "name": "Rent To Own Golf Carts",
   "description": "Premier golf cart dealer serving all 50 states with street-legal electric vehicle sales, service, and rentals for neighborhoods.",
-  "url": "https://neighborgolfcarts.com",
+  "url": "https://renttoowngolfcarts.com",
   "telephone": "1-844-844-6638",
-  "email": "info@neighborgolfcarts.com",
+  "email": "info@renttoowngolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
@@ -148,21 +148,21 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://neighborgolfcarts.com/#website",
-  "name": "Neighborhood Golf Carts",
-  "description": "Official website for Neighborhood Golf Carts - America's premier street-legal electric golf cart dealer serving all 50 states",
-  "url": "https://neighborgolfcarts.com",
+  "@id": "https://renttoowngolfcarts.com/#website",
+  "name": "Rent To Own Golf Carts",
+  "description": "Official website for Rent To Own Golf Carts - America's premier street-legal electric golf cart dealer serving all 50 states",
+  "url": "https://renttoowngolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://neighborgolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://renttoowngolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Neighborhood Golf Carts"
+    "name": "Rent To Own Golf Carts"
   }
 });
 
@@ -180,7 +180,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://neighborgolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://renttoowngolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -188,7 +188,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://neighborgolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://renttoowngolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -196,11 +196,11 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Neighborhood Golf Carts",
+      "name": "Rent To Own Golf Carts",
       "telephone": "1-844-844-6638",
-      "email": "info@neighborgolfcarts.com"
+      "email": "info@renttoowngolfcarts.com"
     },
-    "url": `https://neighborgolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://renttoowngolfcarts.com/vehicles/${vehicle.id}`
   },
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -244,7 +244,7 @@ export const generateServiceSchema = () => ({
   "description": "Comprehensive street-legal golf cart sales, service, repair, and rental services across all 50 United States",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Neighborhood Golf Carts"
+    "name": "Rent To Own Golf Carts"
   },
   "areaServed": {
     "@type": "Country",
@@ -301,24 +301,24 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://neighborgolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://renttoowngolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://neighborgolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://renttoowngolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Neighborhood Golf Carts",
-  "description": "Get in touch with Neighborhood Golf Carts for street-legal golf cart sales, service, rentals, and support",
-  "url": "https://neighborgolfcarts.com/contact",
+  "name": "Contact Rent To Own Golf Carts",
+  "description": "Get in touch with Rent To Own Golf Carts for street-legal golf cart sales, service, rentals, and support",
+  "url": "https://renttoowngolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Neighborhood Golf Carts",
+    "name": "Rent To Own Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
@@ -329,7 +329,7 @@ export const generateContactPageSchema = () => ({
       },
       {
         "@type": "ContactPoint",
-        "email": "info@neighborgolfcarts.com",
+        "email": "info@renttoowngolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
@@ -340,12 +340,12 @@ export const generateContactPageSchema = () => ({
 export const generateTownPageSchema = (townName: string, stateName: string = "New Jersey") => ({
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": `Neighborhood Golf Carts in ${townName}`,
+  "name": `Rent To Own Golf Carts in ${townName}`,
   "description": `Professional street-legal golf cart sales, service, and rentals delivered to ${townName}, ${stateName}`,
-  "url": `https://neighborgolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
+  "url": `https://renttoowngolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Neighborhood Golf Carts",
+    "name": "Rent To Own Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,
@@ -362,13 +362,13 @@ export const generateTownPageSchema = (townName: string, stateName: string = "Ne
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://neighborgolfcarts.com"
+        "item": "https://renttoowngolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://neighborgolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
+        "item": `https://renttoowngolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
       }
     ]
   }

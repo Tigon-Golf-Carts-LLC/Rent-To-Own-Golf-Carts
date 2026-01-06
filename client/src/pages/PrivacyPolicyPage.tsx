@@ -15,7 +15,7 @@ export function PrivacyPolicyPage() {
               </p>
               
               <p className="mb-6">
-                At Delaware Golf Carts, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website delawaregolfcarts.com or engage with our services.
+                At Rent To Own Golf Carts, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website renttoowngolfcarts.com or engage with our services.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Information We Collect</h2>
@@ -111,11 +111,11 @@ export function PrivacyPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <p className="mb-4">If you have any questions about this Privacy Policy or our privacy practices, please contact us:</p>
               <div className="bg-gray-50 p-6 rounded-lg">
-                <p className="mb-2"><strong>Delaware Golf Carts</strong></p>
-                <p className="mb-2">Email: info@delawaregolfcarts.com</p>
+                <p className="mb-2"><strong>Rent To Own Golf Carts</strong></p>
+                <p className="mb-2">Email: info@renttoowngolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving all Delaware counties</p>
-                <p>Website: delawaregolfcarts.com</p>
+                <p>Website: renttoowngolfcarts.com</p>
               </div>
 
               <p className="mt-8 text-sm text-gray-600">

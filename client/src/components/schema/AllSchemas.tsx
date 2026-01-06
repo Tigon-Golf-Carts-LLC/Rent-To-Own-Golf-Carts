@@ -125,10 +125,10 @@ interface AllSchemasProps {
 
 export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps) {
   const {
-    title = "Neighborhood Golf Carts",
+    title = "Rent To Own Golf Carts",
     description = "Premier street-legal golf cart dealership serving all 50 states across the United States",
-    url = "https://neighborgolfcarts.com",
-    breadcrumbs = [{ name: "Home", url: "https://neighborgolfcarts.com/" }],
+    url = "https://renttoowngolfcarts.com",
+    breadcrumbs = [{ name: "Home", url: "https://renttoowngolfcarts.com/" }],
     vehicleName,
     vehicleBrand,
     vehicleModel,
@@ -166,9 +166,9 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Auto Dealer Schema for all pages */}
       <AutoDealerSchema
-        name="Neighborhood Golf Carts"
+        name="Rent To Own Golf Carts"
         description="Premier street-legal electric golf cart dealership serving all 50 states with sales, service, rentals, and financing"
-        url="https://neighborgolfcarts.com"
+        url="https://renttoowngolfcarts.com"
         address={{
           streetAddress: "642 NJ-35",
           addressLocality: "Neptune City",
@@ -177,7 +177,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           addressCountry: "US"
         }}
         telephone="1-844-844-6638"
-        email="info@neighborgolfcarts.com"
+        email="info@renttoowngolfcarts.com"
         brands={["DENAGO", "EVOLUTION"]}
         services={["Golf Cart Sales", "Golf Cart Service", "Golf Cart Rentals", "Financing", "Parts & Accessories"]}
         openingHours={[
@@ -195,7 +195,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       <ContactPointSchema
         contactType="customer service"
         telephone="1-844-844-6638"
-        email="info@neighborgolfcarts.com"
+        email="info@renttoowngolfcarts.com"
         areaServed="United States - All 50 States"
         availableLanguage={["English"]}
         hoursAvailable={[
@@ -277,7 +277,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             features={vehicleFeatures}
             manufacturer={{
               name: vehicleBrand,
-              url: `https://lackawannagolfcarts.com/${vehicleBrand.toLowerCase()}`
+              url: `https://renttoowngolfcarts.com/${vehicleBrand.toLowerCase()}`
             }}
           />
           <VehicleSchemaOld
@@ -307,7 +307,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           <BrandSchema
             name={vehicleBrand}
             description={`${vehicleBrand} electric golf carts available at Lackawanna County Golf Carts`}
-            url={`https://lackawannagolfcarts.com/${vehicleBrand.toLowerCase()}`}
+            url={`https://renttoowngolfcarts.com/${vehicleBrand.toLowerCase()}`}
             manufacturer={vehicleBrand}
             products={[{
               name: vehicleName,
@@ -399,7 +399,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               addressCountry: "US"
             }}
             telephone="1-844-844-6638"
-            email="info@lackawannagolfcarts.com"
+            email="info@renttoowngolfcarts.com"
             brands={["DENAGO", "EVOLUTION"]}
             services={["Golf Cart Sales", "Service & Repair", "Rentals", "Parts & Accessories"]}
           />
@@ -427,7 +427,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               addressCountry: "US"
             }}
             telephone="1-844-844-6638"
-            email="info@lackawannagolfcarts.com"
+            email="info@renttoowngolfcarts.com"
             areaServed={`${locationName} ${locationType}, Lackawanna County, PA`}
             vehicleTypes={["4-Seater Golf Cart", "6-Seater Golf Cart", "Utility Golf Cart"]}
             rentalPolicies={[
@@ -531,7 +531,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           <RentalCarAgencySchema
             name="Lackawanna County Golf Carts - Rental Services"
             description="Professional golf cart rental services throughout Lackawanna County, Pennsylvania"
-            url="https://lackawannagolfcarts.com/rentals"
+            url="https://renttoowngolfcarts.com/rentals"
             address={{
               streetAddress: "Service Area",
               addressLocality: "Lackawanna County",
@@ -540,7 +540,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               addressCountry: "US"
             }}
             telephone="1-844-844-6638"
-            email="info@lackawannagolfcarts.com"
+            email="info@renttoowngolfcarts.com"
             areaServed="Lackawanna County, Pennsylvania"
             vehicleTypes={["4-Seater Golf Cart", "6-Seater Golf Cart", "Utility Golf Cart"]}
             rentalPolicies={[
@@ -629,7 +629,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               location={event.location}
               organizer={{
                 name: "Lackawanna County Golf Carts",
-                url: "https://lackawannagolfcarts.com"
+                url: "https://renttoowngolfcarts.com"
               }}
             />
           ))}

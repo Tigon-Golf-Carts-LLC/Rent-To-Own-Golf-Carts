@@ -16,14 +16,14 @@ interface StateLocationPageTemplateProps {
 export default function StateLocationPageTemplate({ state }: StateLocationPageTemplateProps) {
   const [location] = useLocation();
 
-  const pageTitle = `${state.name} Neighborhood Golf Carts`;
+  const pageTitle = `${state.name} Rent To Own Golf Carts`;
   const pageDescription = `Professional golf cart sales, service, and rentals serving all ${state.name} neighborhoods and communities. Premium DENAGO and Evolution street-legal electric golf carts available throughout ${state.name}.`;
-  const pageUrl = `https://neighborgolfcarts.com/${state.slug}-golf-carts`;
+  const pageUrl = `https://renttoowngolfcarts.com/${state.slug}-golf-carts`;
 
   const breadcrumbs = [
-    { name: "Home", url: "https://neighborgolfcarts.com/" },
-    { name: "States", url: "https://neighborgolfcarts.com/states" },
-    { name: `${state.name} Neighborhood Golf Carts`, url: pageUrl }
+    { name: "Home", url: "https://renttoowngolfcarts.com/" },
+    { name: "States", url: "https://renttoowngolfcarts.com/states" },
+    { name: `${state.name} Rent To Own Golf Carts`, url: pageUrl }
   ];
 
   return (
@@ -51,7 +51,7 @@ export default function StateLocationPageTemplate({ state }: StateLocationPageTe
         <div className="max-w-7xl mx-auto">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              {state.name} Neighborhood Golf Carts
+              {state.name} Rent To Own Golf Carts
             </h1>
             <p className="text-xl mb-8 text-gray-100 max-w-4xl mx-auto">
               Professional golf cart sales, service, and rentals serving all {state.name} neighborhoods and communities. 
@@ -171,7 +171,7 @@ export default function StateLocationPageTemplate({ state }: StateLocationPageTe
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-4 text-gray-900">
-              Why Choose Neighborhood Golf Carts in {state.name}?
+              Why Choose Rent To Own Golf Carts in {state.name}?
             </h2>
           </div>
           
@@ -253,7 +253,7 @@ export default function StateLocationPageTemplate({ state }: StateLocationPageTe
             Ready to Get Your Golf Cart in {state.name}?
           </h2>
           <p className="text-xl mb-8 text-gray-100">
-            Contact Neighborhood Golf Carts today for expert advice and personalized service throughout {state.name}.
+            Contact Rent To Own Golf Carts today for expert advice and personalized service throughout {state.name}.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">

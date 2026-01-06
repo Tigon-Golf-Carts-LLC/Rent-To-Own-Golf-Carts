@@ -45,12 +45,12 @@ export default function AboutPage() {
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Neighborhood Golf Carts",
-          description: "Learn about Neighborhood Golf Carts, the all 50 states's premier golf cart dealership. Expert team, authorized Denago and Evolution dealer serving every shore and beach from nationwide.",
-          url: "https://neighborgolfcarts.com/about",
+          title: "About Rent To Own Golf Carts",
+          description: "Learn about Rent To Own Golf Carts, the all 50 states's premier golf cart dealership. Expert team, authorized Denago and Evolution dealer serving every shore and beach from nationwide.",
+          url: "https://renttoowngolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://neighborgolfcarts.com/" },
-            { name: "About", url: "https://neighborgolfcarts.com/about" }
+            { name: "Home", url: "https://renttoowngolfcarts.com/" },
+            { name: "About", url: "https://renttoowngolfcarts.com/about" }
           ],
           people: [
             {
@@ -79,7 +79,7 @@ export default function AboutPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("about")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            About Neighborhood Golf Carts - all 50 states Golf Cart Experts Since 2008
+            About Rent To Own Golf Carts - all 50 states Golf Cart Experts Since 2008
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Since 2008, we've been the all 50 states's premier destination for premium golf carts, 
@@ -104,7 +104,7 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2008, Neighborhood Golf Carts began with a simple mission: 
+                Founded in 2008, Rent To Own Golf Carts began with a simple mission: 
                 to provide high-quality golf carts and exceptional service to customers throughout the entire all 50 states.
               </p>
               <p className="text-lg text-gray-600 mb-6">

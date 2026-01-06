@@ -27,31 +27,31 @@ export default function HomePage() {
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Neighborhood Golf Carts - Premier Electric Golf Cart Dealership on the Eastern Coast",
-          description: "Discover premium electric golf carts from Denago and Evolution at Neighborhood Golf Carts. Expert sales, service, rentals, and financing throughout the entire all 50 states from nationwide.",
-          url: "https://neighborgolfcarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://neighborgolfcarts.com/" }],
+          title: "Rent To Own Golf Carts - Flexible Rent-to-Own Golf Cart Programs Nationwide",
+          description: "Rent to own premium electric golf carts from Denago and Evolution at Rent To Own Golf Carts. Build equity with monthly payments across all 50 states.",
+          url: "https://renttoowngolfcarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://renttoowngolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Neighborhood Golf Carts helped me find the perfect cart for my needs in Virginia Beach.",
+              reviewBody: "The rent-to-own program made owning a golf cart possible for me. The team at Rent To Own Golf Carts made it easy to build equity with monthly payments.",
               reviewRating: 5,
               datePublished: "2025-01-15",
-              headline: "Outstanding service and selection"
+              headline: "Outstanding rent-to-own program"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts anywhere on the Eastern Coast.",
+              reviewBody: "Professional staff and flexible payment options. Perfect for anyone who needs time to build credit or save for a down payment.",
               reviewRating: 5,
               datePublished: "2025-01-20",
-              headline: "Professional and affordable"
+              headline: "Professional and flexible"
             },
             {
               author: "David Johnson",
-              reviewBody: "Fast delivery and excellent customer support. The Evolution cart I purchased works perfectly.",
+              reviewBody: "Fast approval and excellent customer support. The rent-to-own option allowed me to get the Evolution cart I wanted.",
               reviewRating: 4,
               datePublished: "2025-01-22",
-              headline: "Great customer support"
+              headline: "Great rent-to-own experience"
             }
           ]
         }}
@@ -62,11 +62,11 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Neighborhood Golf Carts - all 50 states Premier Dealership
+                Rent To Own Golf Carts - Nationwide Rent-to-Own Programs
               </h1>
               <p className="text-xl mb-8 text-gray-100">
-                Serving the entire all 50 states with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from nationwide. 
-                Covering all shores, beaches, and coastal communities from Bar Harbor to Miami Beach.
+                Serving all 50 states with flexible rent-to-own golf cart programs. Build equity with monthly payments toward ownership of premium Evolution and Denago electric golf carts. 
+                Perfect for those needing time to build credit, save for a down payment, or with inconsistent income.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -96,11 +96,11 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Neighborhood Golf Carts?
+            Why Choose Rent To Own Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
-            We're more than just a dealership - we're your coastline partner in golf cart ownership 
-            with comprehensive services and unmatched expertise across 14 eastern states.
+            We're more than just a dealership - we're your partner in achieving golf cart ownership 
+            through flexible rent-to-own programs that help you build equity with every payment.
           </p>
           
           <div className="grid md:grid-cols-4 gap-8">
@@ -128,9 +128,9 @@ export default function HomePage() {
               <div className="bg-theme-orange w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Percent className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-semibold mb-3 text-gray-900">0% Financing</h3>
+              <h3 className="text-xl font-semibold mb-3 text-gray-900">Rent-to-Own</h3>
               <p className="text-gray-600">
-                Flexible payment options with 0% financing available on select models.
+                Build equity with monthly payments. Rent credits accumulate toward your down payment.
               </p>
             </div>
             
@@ -151,10 +151,10 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Neighborhood Golf Carts - Top Golf Cart and LSV Brands
+            Rent To Own Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
-            We carry the most trusted names in Golf Carts and Low Speed Vehicles across the all 50 states
+            We carry the most trusted names in Golf Carts and Low Speed Vehicles with flexible rent-to-own options
           </p>
           
           <div className="grid grid-cols-2 md:grid-cols-6 gap-6 mb-12">
@@ -325,16 +325,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* About Neighborhood Golf Carts Section */}
+      {/* About Rent To Own Golf Carts Section */}
       <section className="py-12 md:py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6 text-gray-900">
-                About Neighborhood Golf Carts
+                About Rent To Own Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
-                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout the entire all 50 states from nationwide.
+                With over 15 years of experience in the golf cart industry, we've pioneered rent-to-own programs that make golf cart ownership accessible to everyone across all 50 states. Build equity with every payment!
               </p>
               
               <div className="grid grid-cols-2 gap-4 md:gap-8 mb-6 md:mb-8">

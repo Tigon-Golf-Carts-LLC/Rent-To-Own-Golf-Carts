@@ -46,10 +46,10 @@ export default function NewInventoryPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Inventory - New & Used | Neighborhood Golf Carts"
+        title="Golf Cart Inventory - New & Used | Rent To Own Golf Carts"
         description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs along the all 50 states."
         keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, all 50 states golf carts, shore side golf carts"
-        canonicalUrl="https://neighborgolfcarts.com/inventory"
+        canonicalUrl="https://renttoowngolfcarts.com/inventory"
         ogImage="/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
         ogType="website"
       />

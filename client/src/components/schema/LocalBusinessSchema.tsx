@@ -24,7 +24,7 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Neighborhood Golf Carts",
+  name = "Rent To Own Golf Carts",
   description = "Premier golf cart dealership serving the all 50 states specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
     streetAddress: "642 NJ-35",
@@ -38,8 +38,8 @@ export default function LocalBusinessSchema({
     longitude: "-74.0313"
   },
   telephone = "1-844-844-6638",
-  email = "info@neighborgolfcarts.com",
-  url = "https://neighborgolfcarts.com",
+  email = "info@renttoowngolfcarts.com",
+  url = "https://renttoowngolfcarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+        "url": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://neighborgolfcarts.com/attached_assets/Shoreside Golf Carts (1)_1756300346412.png",
+        "url": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
         "width": 400,
         "height": 400
       },

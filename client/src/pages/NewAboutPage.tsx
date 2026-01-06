@@ -63,10 +63,10 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Neighborhood Golf Carts - Your Premier all 50 states Golf Cart Dealer"
-        description="Learn about Neighborhood Golf Carts, the all 50 states's trusted golf cart dealer serving 400+ beach locations with premium DENAGO and EVOLUTION vehicles since 2008."
-        keywords="Shoreside golf carts, about us, eastern coastline golf cart dealer, DENAGO dealer, EVOLUTION dealer, nationwide beach locations"
-        canonicalUrl="https://neighborgolfcarts.com/about"
+        title="About Rent To Own Golf Carts - Your Premier Nationwide Rent-to-Own Provider"
+        description="Learn about Rent To Own Golf Carts, America's trusted rent-to-own golf cart provider serving all 50 states with premium DENAGO and EVOLUTION vehicles and flexible payment programs."
+        keywords="rent to own golf carts, about us, rent-to-own golf cart dealer, DENAGO dealer, EVOLUTION dealer, nationwide"
+        canonicalUrl="https://renttoowngolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -76,12 +76,12 @@ export default function NewAboutPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat overflow-hidden" style={getHeroBackgroundStyle("about")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
-              About Delaware Golf Carts
+              About Rent To Own Golf Carts
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto drop-shadow-md">
-              Since 2010, we've been Delaware's premier destination for premium golf carts, 
-              exceptional service, and unmatched customer care. Serving all municipalities 
-              across New Castle, Kent, and Sussex Counties with pride and professionalism.
+              Since 2010, we've been America's premier destination for rent-to-own golf carts, 
+              exceptional service, and unmatched customer care. Serving all 50 states 
+              with flexible payment programs that help you build equity toward ownership.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -106,7 +106,7 @@ export default function NewAboutPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-600">
                   <p>
-                    Founded in 2010 in Delaware, Delaware Golf Carts began with a simple mission: 
+                    Founded in 2010 in Delaware, Rent To Own Golf Carts began with a simple mission: 
                     to provide high-quality golf carts and exceptional service to customers throughout all 
                     of Delaware's three counties and diverse communities.
                   </p>
@@ -163,13 +163,13 @@ export default function NewAboutPage() {
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
-                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Delaware Golf Carts Service</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Rent To Own Golf Carts Service</h3>
                   <div className="grid md:grid-cols-1 gap-4 text-sm">
                     <div className="bg-white p-4 rounded-lg shadow">
-                      <h4 className="font-semibold text-theme-orange">Delaware Golf Carts</h4>
+                      <h4 className="font-semibold text-theme-orange">Rent To Own Golf Carts</h4>
                       <p className="text-gray-600">Serving all Delaware counties</p>
                       <p className="text-gray-700">1-844-844-6638</p>
-                      <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                      <p className="text-gray-600">info@renttoowngolfcarts.com</p>
                     </div>
                   </div>
                 </div>
@@ -296,7 +296,7 @@ export default function NewAboutPage() {
         <section className="py-16 bg-theme-primary text-white">
           <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold mb-6">
-              Ready to Experience the Neighborhood Golf Carts Difference?
+              Ready to Experience the Rent To Own Golf Carts Difference?
             </h2>
             <p className="text-xl mb-8">
               Join thousands of satisfied customers who trust us for their golf cart needs.
@@ -337,7 +337,7 @@ export default function NewAboutPage() {
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-lg font-medium text-theme-orange mb-2">info@lackawannagolfcarts.com</p>
+                  <p className="text-lg font-medium text-theme-orange mb-2">info@renttoowngolfcarts.com</p>
                   <p className="text-gray-600">Quick response guaranteed</p>
                 </CardContent>
               </Card>
