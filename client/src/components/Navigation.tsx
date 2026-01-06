@@ -37,7 +37,7 @@ export default function Navigation() {
             <Link href="/">
               <div className="rounded-lg cursor-pointer">
                 <img 
-                  src="/attached_assets/RENT_TO_OWN_GOLF_CARTS_1767728623822.png" 
+                  src="/attached_assets/RENT_TO_OWN_GOLF_CART_SITE_NAV_1767728883812.png" 
                   alt="Rent To Own Golf Carts Logo" 
                   className="h-56 w-56 object-contain"
                 />
