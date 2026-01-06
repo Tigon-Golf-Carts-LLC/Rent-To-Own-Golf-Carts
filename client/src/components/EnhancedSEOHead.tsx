@@ -28,7 +28,7 @@ export function buildSEOMetadata(config: PageSEOConfig): SEOMetadata {
   const description = `${config.benefitSentence} Call 1-844-844-6638.`;
   
   // Get hero image - priority: customImage > pageName background > fallback
-  let heroImage = "/attached_assets/NEIGHBORHOOD GOLF CARTS (1)_1764008828101.png"; // fallback logo
+  let heroImage = "/attached_assets/RENT_TO_OWN_GOLF_CARTS_1767728623822.png"; // fallback logo
   
   if (config.customImage) {
     heroImage = config.customImage;
@@ -69,8 +69,8 @@ export default function EnhancedSEOHead({ config }: EnhancedSEOHeadProps) {
       {metadata.canonicalUrl && <link rel="canonical" href={metadata.canonicalUrl} />}
       
       {/* Favicon and Icons */}
-      <link rel="icon" type="image/png" href="/attached_assets/NEIGHBORHOOD GOLF CARTS (1)_1764008828101.png" />
-      <link rel="apple-touch-icon" href="/attached_assets/NEIGHBORHOOD GOLF CARTS (1)_1764008828101.png" />
+      <link rel="icon" type="image/png" href="/attached_assets/RENT_TO_OWN_GOLF_CARTS_1767728623822.png" />
+      <link rel="apple-touch-icon" href="/attached_assets/RENT_TO_OWN_GOLF_CARTS_1767728623822.png" />
       
       {/* Open Graph Tags */}
       <meta property="og:title" content={metadata.title} />
