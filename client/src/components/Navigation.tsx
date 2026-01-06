@@ -38,7 +38,7 @@ export default function Navigation() {
               <div className="rounded-lg cursor-pointer">
                 <img 
                   src="/attached_assets/NEIGHBORHOOD GOLF CARTS (1)_1764008828101.png" 
-                  alt="Neighborhood Golf Carts Logo" 
+                  alt="Rent To Own Golf Carts Logo" 
                   className="h-56 w-56 object-contain"
                 />
               </div>

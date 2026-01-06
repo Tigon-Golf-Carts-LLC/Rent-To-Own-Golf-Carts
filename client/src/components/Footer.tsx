@@ -10,8 +10,8 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              America's premier neighborhood golf cart dealership serving customers across 
-              all 50 states nationwide with quality street-legal carts and expert service.
+              America's premier rent-to-own golf cart provider serving customers across 
+              all 50 states nationwide. Build equity with monthly payments toward ownership.
             </p>
           </div>
 
@@ -66,8 +66,8 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                America's premier neighborhood golf cart dealership serving customers across 
-                all 50 states nationwide with quality street-legal carts and expert service.
+                America's premier rent-to-own golf cart provider serving customers across 
+                all 50 states nationwide. Build equity with monthly payments toward ownership.
               </p>
             </div>
 
@@ -161,12 +161,12 @@ export default function Footer() {
         <div className="border-t border-gray-200 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
-              © 2025 Neighborhood Golf Carts. All rights reserved. | 
+              © 2025 Rent To Own Golf Carts. All rights reserved. | 
               <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Neighborhood Golf Carts - Serving all 50 states nationwide with premium street-legal golf carts and exceptional service.
+              Rent To Own Golf Carts - Serving all 50 states nationwide with flexible rent-to-own programs and exceptional service.
             </div>
           </div>
         </div>
