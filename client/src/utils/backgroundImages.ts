@@ -1,15 +1,14 @@
 // Rent To Own Golf Carts - Professional Showroom Background Images
-// 9 new professional showroom images for dynamic backgrounds
+// 8 new professional showroom images for dynamic backgrounds
 
-import image1 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood_1764084707794.jpeg";
-import image2 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood- 2_1764084707795.jpeg";
-import image3 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood 1_1764084707795.jpeg";
-import image4 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood 3_1764084707795.jpeg";
-import image5 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood 4_1764084707795.jpeg";
-import image6 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood 5_1764084707796.jpeg";
-import image7 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood 6_1764084707796.jpeg";
-import image8 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood 7_1764084707796.jpeg";
-import image9 from "@assets/Neighborhood Golf Carts - NGC - Golf Carts For The Neighborhood 8_1764084707797.jpeg";
+import image1 from "@assets/RENT_TO_OWN_GOLF_CARTS_1767729052372.jpeg";
+import image2 from "@assets/RENT_TO_OWN_GOLF_CARTS_1_1767729052372.jpeg";
+import image3 from "@assets/RENT_TO_OWN_GOLF_CARTS_3_1767729052371.jpeg";
+import image4 from "@assets/RENT_TO_OWN_GOLF_CARTS_4_1767729052371.jpeg";
+import image5 from "@assets/RENT_TO_OWN_GOLF_CARTS_5_1767729052370.jpeg";
+import image6 from "@assets/RENT_TO_OWN_GOLF_CARTS_6_1767729052371.jpeg";
+import image7 from "@assets/RENT_TO_OWN_GOLF_CARTS_7_1767729052370.jpeg";
+import image8 from "@assets/RENT_TO_OWN_GOLF_CARTS_8_1767729052369.jpeg";
 
 export const backgroundImages = [
   image1,
@@ -20,7 +19,6 @@ export const backgroundImages = [
   image6,
   image7,
   image8,
-  image9,
 ];
 
 // Page-specific background image assignments for consistency
@@ -33,7 +31,7 @@ export const pageBackgrounds = {
   contact: image6,        // Customer reception area
   showroom: image7,       // Premium showroom interior
   denago: image8,         // Showroom for Denago vehicles
-  evolution: image9,      // Showroom for Evolution vehicles
+  evolution: image1,      // Showroom for Evolution vehicles
   vehicle: image3,        // Individual vehicle display
   vehicleDetail: image7,  // Premium vehicle showcase
   counties: image2,       // Showroom for county/state pages
@@ -57,7 +55,7 @@ export const getRandomBackground = (): string => {
 // Function to get a random background for vehicle pages
 export const getRandomVehicleBackground = (): string => {
   // Use a subset of images that work well for vehicle displays
-  const vehicleImages = [image3, image7, image8, image9];
+  const vehicleImages = [image3, image7, image8, image1];
   const randomIndex = Math.floor(Math.random() * vehicleImages.length);
   return vehicleImages[randomIndex];
 };
