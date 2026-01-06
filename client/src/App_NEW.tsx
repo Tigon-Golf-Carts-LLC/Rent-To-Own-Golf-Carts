@@ -144,6 +144,22 @@ import EvolutionClassic4PlusPage from "@/pages/vehicles/EvolutionClassic4PlusPag
 import EvolutionCarrier6PlusPage from "@/pages/vehicles/EvolutionCarrier6PlusPage";
 import EvolutionD6MaxXt4Page from "@/pages/vehicles/EvolutionD6MaxXt4Page";
 import ApplyPage from "@/pages/ApplyPage";
+import FinancingPage from "@/pages/FinancingPage";
+
+// Additional Vehicle Pages
+import EvolutionCarrier8Plus from "@/pages/vehicles/EvolutionCarrier8Plus";
+import EvolutionClassic2Plus from "@/pages/vehicles/EvolutionClassic2Plus";
+import EvolutionClassic2Pro from "@/pages/vehicles/EvolutionClassic2Pro";
+import EvolutionD5Maverick4 from "@/pages/vehicles/EvolutionD5Maverick4";
+import EvolutionD5Maverick6 from "@/pages/vehicles/EvolutionD5Maverick6";
+import EvolutionD5Maverick6Plus from "@/pages/vehicles/EvolutionD5Maverick6Plus";
+import EvolutionD5Ranger22Plus from "@/pages/vehicles/EvolutionD5Ranger22Plus";
+import EvolutionD5Ranger6Plus from "@/pages/vehicles/EvolutionD5Ranger6Plus";
+import EvolutionD6MaxGT4 from "@/pages/vehicles/EvolutionD6MaxGT4";
+import EvolutionD6MaxGT6 from "@/pages/vehicles/EvolutionD6MaxGT6";
+import EvolutionD6MaxXT6 from "@/pages/vehicles/EvolutionD6MaxXT6";
+import EvolutionForester4Plus from "@/pages/vehicles/EvolutionForester4Plus";
+import EvolutionTurfman1000 from "@/pages/vehicles/EvolutionTurfman1000";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -175,6 +191,7 @@ function Router() {
             <Route path="/thank-you" component={ThankYouPage} />
             <Route path="/showroom" component={ShowroomPage} />
             <Route path="/apply" component={ApplyPage} />
+            <Route path="/financing" component={FinancingPage} />
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
             
@@ -451,6 +468,21 @@ function Router() {
             <Route path="/vehicles/evolution-classic-4-plus" component={EvolutionClassic4PlusPage} />
             <Route path="/vehicles/evolution-carrier-6-plus" component={EvolutionCarrier6PlusPage} />
             <Route path="/vehicles/evolution-d6-max-xt4" component={EvolutionD6MaxXt4Page} />
+            
+            {/* Additional EVOLUTION Vehicles */}
+            <Route path="/vehicles/evolution-carrier-8-plus" component={EvolutionCarrier8Plus} />
+            <Route path="/vehicles/evolution-classic-2-plus" component={EvolutionClassic2Plus} />
+            <Route path="/vehicles/evolution-classic-2-pro" component={EvolutionClassic2Pro} />
+            <Route path="/vehicles/evolution-d5-maverick-4" component={EvolutionD5Maverick4} />
+            <Route path="/vehicles/evolution-d5-maverick-6" component={EvolutionD5Maverick6} />
+            <Route path="/vehicles/evolution-d5-maverick-6-plus" component={EvolutionD5Maverick6Plus} />
+            <Route path="/vehicles/evolution-d5-ranger-22-plus" component={EvolutionD5Ranger22Plus} />
+            <Route path="/vehicles/evolution-d5-ranger-6-plus" component={EvolutionD5Ranger6Plus} />
+            <Route path="/vehicles/evolution-d6-max-gt4" component={EvolutionD6MaxGT4} />
+            <Route path="/vehicles/evolution-d6-max-gt6" component={EvolutionD6MaxGT6} />
+            <Route path="/vehicles/evolution-d6-max-xt6" component={EvolutionD6MaxXT6} />
+            <Route path="/vehicles/evolution-forester-4-plus" component={EvolutionForester4Plus} />
+            <Route path="/vehicles/evolution-turfman-1000" component={EvolutionTurfman1000} />
             
             {/* 404 Page */}
             <Route component={NotFound} />
