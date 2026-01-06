@@ -4,8 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Users, Award, Target, Heart, Phone, Mail, MapPin, Calendar } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
-import { DELAWARE_MUNICIPALITIES_LIST, type Municipality } from "../data/allDelawareMunicipalities";
-import { DELAWARE_COUNTIES } from "../data/delawareCounties";
+import { ALL_50_STATES } from "../data/all50States";
 import heroImage from "@assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
@@ -15,7 +14,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing all all 50 states communities with the best golf cart experience from nationwide."
+      description: "Passionate about providing communities nationwide with the best rent-to-own golf cart experience."
     },
     {
       name: "Sarah Martinez",
@@ -50,8 +49,8 @@ export default function NewAboutPage() {
     },
     {
       icon: Target,
-      title: "Local Focus",
-      description: "Proud to serve all 400+ all 50 states beach locations with personalized, community-focused service."
+      title: "Nationwide Reach",
+      description: "Proud to serve customers in all 50 states with personalized, community-focused service."
     },
     {
       icon: Heart,
@@ -106,45 +105,44 @@ export default function NewAboutPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-600">
                   <p>
-                    Founded in 2010 in Delaware, Rent To Own Golf Carts began with a simple mission: 
-                    to provide high-quality golf carts and exceptional service to customers throughout all 
-                    of Delaware's three counties and diverse communities.
+                    Founded in 2010, Rent To Own Golf Carts began with a simple mission: 
+                    to make premium golf cart ownership accessible to everyone through flexible 
+                    rent-to-own programs that build equity with every payment.
                   </p>
                   <p>
-                    Delaware stands as a unique state with just three counties, encompassing 
-                    everything from Wilmington's urban energy in New Castle County to Dover's political center in Kent County, and from the 
-                    famous resort communities and historic coastal towns throughout the all 50 states.
+                    We understand that not everyone can pay for a golf cart upfront. Whether you have 
+                    bad credit, inconsistent income, or simply prefer to save for a larger down payment, 
+                    our rent-to-own programs are designed specifically for you.
                   </p>
                   <p>
-                    Delaware holds a special place in American history as the "First State" to ratify the Constitution, with communities like Lewes being 
-                    the "First Town in the First State." Today, Delaware is equally 
-                    renowned for its pristine beaches, championship golf courses, beautiful communities from Wilmington to the coast, and thriving businesses that appreciate 
-                    premium recreational vehicles.
+                    Today, we proudly serve customers in all 50 states with premium EVOLUTION and DENAGO 
+                    golf carts. Our rent-to-own model allows you to lock in your purchase price while 
+                    building rent credits toward your eventual down payment.
                   </p>
                   <p>
-                    With Delaware's excellent highway system including I-95, Route 1, and Route 13, 
-                    and the all 50 states's beautiful coastal communities from nationwide attract residents and visitors who 
-                    demand excellence in every aspect of their lives—including their golf cart experience.
+                    From coastal communities to inland neighborhoods, golf courses to retirement villages, 
+                    we deliver premium electric vehicles to customers who demand quality and appreciate 
+                    flexible payment options that work with their budget.
                   </p>
                   <p>
-                    From the beach towns of Dewey Beach and Ocean View to the urban centers of Wilmington and Dover, we proudly serve all 
-                    Delaware municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
-                    less than the finest quality and service throughout the First State.
+                    Our nationwide delivery network ensures that no matter where you are in America, 
+                    you can experience the freedom and convenience of owning a premium golf cart 
+                    through our innovative rent-to-own program.
                   </p>
                 </div>
 
                 <div className="mt-8 grid grid-cols-3 gap-4">
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">15+</div>
-                    <div className="text-sm text-gray-600">Years Serving Delaware</div>
+                    <div className="text-sm text-gray-600">Years Experience</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">1000+</div>
+                    <div className="text-2xl font-bold text-theme-orange">5000+</div>
                     <div className="text-sm text-gray-600">Satisfied Customers</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">{DELAWARE_MUNICIPALITIES_LIST.length}</div>
-                    <div className="text-sm text-gray-600">Municipalities Served</div>
+                    <div className="text-2xl font-bold text-theme-orange">50</div>
+                    <div className="text-sm text-gray-600">States Served</div>
                   </div>
                 </div>
               </div>
@@ -152,14 +150,14 @@ export default function NewAboutPage() {
               <div className="relative">
                 <div className="w-full h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden shadow-lg">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d195876.91772958!2d-75.5!3d39.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a1e6a1b7b7b%3A0x6f5e8c5e8c5e8c5e!2sDelaware%2C%20USA!5e0!3m2!1sen!2sus!4v1753817570000!5m2!1sen!2sus"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12587095.97!2d-95.71289!3d37.09024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54eab584e432360b%3A0x1c3bb99243deb742!2sUnited%20States!5e0!3m2!1sen!2sus!4v1753817570000!5m2!1sen!2sus"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Delaware Service Area Map"
+                    title="Nationwide Service Area Map"
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
@@ -167,7 +165,7 @@ export default function NewAboutPage() {
                   <div className="grid md:grid-cols-1 gap-4 text-sm">
                     <div className="bg-white p-4 rounded-lg shadow">
                       <h4 className="font-semibold text-theme-orange">Rent To Own Golf Carts</h4>
-                      <p className="text-gray-600">Serving all Delaware counties</p>
+                      <p className="text-gray-600">Serving all 50 states nationwide</p>
                       <p className="text-gray-700">1-844-844-6638</p>
                       <p className="text-gray-600">info@renttoowngolfcarts.com</p>
                     </div>
@@ -232,57 +230,22 @@ export default function NewAboutPage() {
           </div>
         </section>
 
-        {/* Service Area */}
+        {/* Service Area - All 50 States */}
         <section className="py-16 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Service Area</h2>
-              <p className="text-lg text-gray-600">Proudly serving all of Sussex County, Delaware</p>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-6 mb-12">
-              <Card className="text-center">
-                <CardHeader>
-                  <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Northern Sussex County</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-600 mb-4">Milford, Milton, Ellendale, and northern inland communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
-                </CardContent>
-              </Card>
-
-              <Card className="text-center">
-                <CardHeader>
-                  <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Central Sussex County</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-600 mb-4">Georgetown, Seaford, Bridgeville, and central Delaware towns</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
-                </CardContent>
-              </Card>
-
-              <Card className="text-center">
-                <CardHeader>
-                  <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Delaware Coastal Region</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-600 mb-4">Rehoboth Beach, Bethany Beach, Lewes, and all coastal communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
-                </CardContent>
-              </Card>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Serving All 50 States</h2>
+              <p className="text-lg text-gray-600">Rent-to-own golf cart programs available nationwide</p>
             </div>
 
             <div className="bg-white p-8 rounded-2xl shadow-lg">
-              <h3 className="text-2xl font-bold text-center mb-6">Complete Sussex County Coverage</h3>
-              <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 text-sm text-gray-600">
-                {DELAWARE_MUNICIPALITIES_LIST.map((municipality: Municipality, index: number) => (
+              <h3 className="text-2xl font-bold text-center mb-6">Complete Nationwide Coverage</h3>
+              <div className="grid grid-cols-2 md:grid-cols-5 lg:grid-cols-10 gap-4 text-sm text-gray-600">
+                {ALL_50_STATES.map((state, index) => (
                   <div key={index} className="text-center py-2">
-                    <Link href={municipality.url}>
+                    <Link href={`/${state.slug}-golf-carts`}>
                       <span className="text-theme-orange font-medium hover:text-orange-600 cursor-pointer transition-colors">
-                        {municipality.name} {municipality.type}
+                        {state.name}
                       </span>
                     </Link>
                   </div>
@@ -362,7 +325,7 @@ export default function NewAboutPage() {
                   <CardTitle>Service Area</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600">All 24 Luzerne County municipalities plus delivery service</p>
+                  <p className="text-gray-600">All 50 states with nationwide delivery</p>
                 </CardContent>
               </Card>
             </div>
