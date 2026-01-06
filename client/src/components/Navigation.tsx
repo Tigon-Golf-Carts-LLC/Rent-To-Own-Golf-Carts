@@ -106,9 +106,14 @@ export default function Navigation() {
             </div>
 
             <div className="flex items-center space-x-4">
+              <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer">
+                <Button className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2 text-sm font-medium" data-testid="button-apply-nav">
+                  APPLY NOW
+                </Button>
+              </a>
               <a href="tel:1-844-844-6638">
-                <Button className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2 text-sm font-medium">
-                  Call Now 1-844-844-6638
+                <Button variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white px-4 py-2 text-sm font-medium">
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -275,10 +280,15 @@ export default function Navigation() {
                     </Link>
                   </div>
                   
-                  <div className="border-t pt-4 mt-4">
+                  <div className="border-t pt-4 mt-4 space-y-3">
+                    <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer">
+                      <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full" data-testid="button-apply-mobile">
+                        APPLY NOW
+                      </Button>
+                    </a>
                     <a href="tel:1-844-844-6638">
-                      <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full">
-                        Call Now 1-844-844-6638
+                      <Button variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white w-full mt-2">
+                        Call 1-844-844-6638
                       </Button>
                     </a>
                   </div>

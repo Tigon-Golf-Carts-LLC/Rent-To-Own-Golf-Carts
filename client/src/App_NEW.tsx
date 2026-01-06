@@ -143,6 +143,7 @@ import EvolutionD5Maverick4PlusPage from "@/pages/vehicles/EvolutionD5Maverick4P
 import EvolutionClassic4PlusPage from "@/pages/vehicles/EvolutionClassic4PlusPage";
 import EvolutionCarrier6PlusPage from "@/pages/vehicles/EvolutionCarrier6PlusPage";
 import EvolutionD6MaxXt4Page from "@/pages/vehicles/EvolutionD6MaxXt4Page";
+import ApplyPage from "@/pages/ApplyPage";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -173,6 +174,7 @@ function Router() {
             <Route path="/contact" component={ContactPage} />
             <Route path="/thank-you" component={ThankYouPage} />
             <Route path="/showroom" component={ShowroomPage} />
+            <Route path="/apply" component={ApplyPage} />
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
             
