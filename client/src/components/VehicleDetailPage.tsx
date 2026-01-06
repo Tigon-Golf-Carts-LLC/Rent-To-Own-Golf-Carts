@@ -281,21 +281,21 @@ export default function VehicleDetailPage({
           </div>
         </section>
 
-        {/* Why Choose Atlantic County Golf Carts */}
+        {/* Why Choose Rent To Own Golf Carts */}
         <section className="py-16 px-4 bg-theme-primary text-white">
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-4">
-                Why Choose Atlantic County Golf Carts?
+                Why Choose Rent To Own Golf Carts?
               </h2>
             </div>
 
             <div className="grid lg:grid-cols-3 gap-8">
               <div className="text-center">
                 <Shield className="w-16 h-16 text-theme-orange mx-auto mb-4" />
-                <h3 className="text-xl font-bold mb-4">Expert Service</h3>
+                <h3 className="text-xl font-bold mb-4">Flexible Payments</h3>
                 <p className="text-blue-100">
-                  Professional installation, maintenance, and warranty support for all {brand} vehicles in Atlantic County, New Jersey.
+                  Build equity with every monthly payment. Our rent-to-own program works with all credit types nationwide.
                 </p>
               </div>
 
@@ -309,9 +309,9 @@ export default function VehicleDetailPage({
 
               <div className="text-center">
                 <MapPin className="w-16 h-16 text-theme-orange mx-auto mb-4" />
-                <h3 className="text-xl font-bold mb-4">Local Expertise</h3>
+                <h3 className="text-xl font-bold mb-4">Nationwide Service</h3>
                 <p className="text-blue-100">
-                  Deep knowledge of Atlantic County's communities and terrain to help you choose the perfect vehicle for your needs.
+                  Serving all 50 states with delivery and support to help you get the perfect vehicle for your needs.
                 </p>
               </div>
             </div>
@@ -325,9 +325,14 @@ export default function VehicleDetailPage({
               Ready to Experience the {vehicleName}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Atlantic County Golf Carts today for pricing, availability, and to schedule your test drive.
+              Contact Rent To Own Golf Carts today for pricing, availability, and to start your rent-to-own journey.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white">
+                  Apply Now - Rent To Own
+                </Button>
+              </a>
               <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />

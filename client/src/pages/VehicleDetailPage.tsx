@@ -98,14 +98,14 @@ export default function VehicleDetailPage() {
     <>
       {/* Dynamic SEO Head */}
       <Helmet>
-        <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Lackawanna County Golf Carts</title>
-        <meta name="description" content={`${vehicle.name} for sale at Lackawanna County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
-        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Luzerne County golf carts, TIGON dealer Pennsylvania, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
+        <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Rent To Own Golf Carts</title>
+        <meta name="description" content={`${vehicle.name} available through Rent To Own Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with rent-to-own options.`} />
+        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, rent to own golf carts, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
         <link rel="canonical" href={`https://renttoowngolfcarts.com/vehicle/${vehicle.id}`} />
         
         {/* Open Graph */}
-        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Lackawanna County Golf Carts`} />
-        <meta property="og:description" content={`${vehicle.description} Available now at Lackawanna County Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
+        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Rent To Own Golf Carts`} />
+        <meta property="og:description" content={`${vehicle.description} Available through Rent To Own Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with flexible rent-to-own options.`} />
         <meta property="og:url" content={`https://renttoowngolfcarts.com/vehicle/${vehicle.id}`} />
         <meta property="og:type" content="product" />
         <meta property="og:image" content={`https://renttoowngolfcarts.com${vehicle.images[0]}`} />
@@ -182,13 +182,18 @@ export default function VehicleDetailPage() {
             <a href="tel:1-844-844-6638">
               <Button size="lg" className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
-                Schedule Test Drive
+                Call 1-844-844-6638
               </Button>
             </a>
-            <a href="https://tigongolfcarts.com/apply-for-financing/" target="_blank" rel="noopener noreferrer">
+            <Link href="/contact">
               <Button size="lg" variant="outline" className="w-full border-theme-orange text-theme-orange hover:bg-theme-orange hover:text-white">
                 <MessageCircle className="w-4 h-4 mr-2" />
-                Get Financing Quote
+                Request Quote
+              </Button>
+            </Link>
+            <a href="https://app.hci.net/appxpress/qualify/rto?n=1&d=1342" target="_blank" rel="noopener noreferrer">
+              <Button size="lg" className="w-full bg-green-600 hover:bg-green-700 text-white" data-testid="button-apply-vehicle-dynamic">
+                Apply Now - Rent To Own
               </Button>
             </a>
             {vehicle.externalUrl && (
