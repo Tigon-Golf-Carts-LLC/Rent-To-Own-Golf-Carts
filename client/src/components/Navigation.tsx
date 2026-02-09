@@ -18,6 +18,7 @@ export default function Navigation() {
   const navItems = [
     { path: "/", label: "Home" },
     { path: "/inventory", label: "Inventory" },
+    { path: "/live-inventory", label: "Live Inventory" },
     { path: "/rentals", label: "Rentals" },
     { path: "/services", label: "Services" },
     { path: "/showroom", label: "Showroom" },
