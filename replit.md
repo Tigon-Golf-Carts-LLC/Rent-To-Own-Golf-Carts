@@ -53,6 +53,17 @@ I want iterative development. Ask before making major changes.
 - Options for those saving for a down payment
 - Flexible terms for individuals with inconsistent income
 
+### Live Inventory Integration (February 2026)
+- **Tigon DMS API Integration**: Live inventory feed from https://api.tigondms.com/wp-website (no auth required)
+- **Backend Proxy**: server/dms-proxy.ts with in-memory caching (carts: 2min, stores: 1hr, cart detail: 5min, slug-map: 2min)
+- **SEO-Friendly URLs**: 344 slug-based URLs in format /golfcart/{make}-{model}-{color}-{city}-{state}-{country}
+- **Live Data**: 807 carts, 13 brands (Denago, Evolution, Club Car, Yamaha, EZGO, etc.), 11 stores
+- **Scheduled Refresh**: Automatic cache refresh at 10 PM EST daily without external cron
+- **LiveInventoryPage**: Advanced filters (brand, condition, power, location, price sort), pagination, search
+- **LiveCartDetailPage**: Image gallery, full specifications, battery/engine info, rent-to-own CTAs
+- **Application URL**: https://app.hci.net/appxpress/qualify/rto?n=1&d=1342
+- **Image Handling**: S3_CARTS_URL for public images, COMING_SOON_IMAGE as fallback
+
 ### Technical Infrastructure
 - Updated all SEO metadata with rent-to-own focus
 - Updated all page content with new branding and messaging
