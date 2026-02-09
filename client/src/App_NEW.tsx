@@ -160,7 +160,6 @@ import EvolutionD6MaxGT6 from "@/pages/vehicles/EvolutionD6MaxGT6";
 import EvolutionD6MaxXT6 from "@/pages/vehicles/EvolutionD6MaxXT6";
 import EvolutionForester4Plus from "@/pages/vehicles/EvolutionForester4Plus";
 import EvolutionTurfman1000 from "@/pages/vehicles/EvolutionTurfman1000";
-import LiveInventoryPage from "@/pages/LiveInventoryPage";
 import LiveCartDetailPage from "@/pages/LiveCartDetailPage";
 
 const queryClient = new QueryClient({
@@ -194,7 +193,6 @@ function Router() {
             <Route path="/showroom" component={ShowroomPage} />
             <Route path="/apply" component={ApplyPage} />
             <Route path="/financing" component={FinancingPage} />
-            <Route path="/live-inventory" component={LiveInventoryPage} />
             <Route path="/golfcart/:slug" component={LiveCartDetailPage} />
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />

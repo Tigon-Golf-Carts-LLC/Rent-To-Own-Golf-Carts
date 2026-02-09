@@ -93,9 +93,9 @@ export default function LiveCartDetailPage() {
         <div className="text-center">
           <h1 className="text-3xl font-bold text-gray-800 mb-4">Vehicle Not Found</h1>
           <p className="text-gray-600 mb-6">The vehicle you're looking for may no longer be available.</p>
-          <Link href="/live-inventory">
+          <Link href="/inventory">
             <Button className="bg-[#0e2e55] hover:bg-[#0a1f3d] text-white">
-              <ArrowLeft className="w-4 h-4 mr-2" /> Browse Live Inventory
+              <ArrowLeft className="w-4 h-4 mr-2" /> Browse Inventory
             </Button>
           </Link>
         </div>
@@ -116,7 +116,7 @@ export default function LiveCartDetailPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 py-6">
-        <Link href="/live-inventory">
+        <Link href="/inventory">
           <Button variant="ghost" className="mb-4 text-[#0e2e55] hover:text-[#0a1f3d]">
             <ArrowLeft className="w-4 h-4 mr-2" /> Back to Inventory
           </Button>
