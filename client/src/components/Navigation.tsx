@@ -22,7 +22,6 @@ export default function Navigation() {
     { path: "/rentals", label: "Rentals" },
     { path: "/services", label: "Services" },
     { path: "/showroom", label: "Showroom" },
-    { path: "/contact", label: "Contact" },
   ];
 
   const isActive = (path: string) => {
@@ -100,6 +99,11 @@ export default function Navigation() {
                   <DropdownMenuItem asChild>
                     <Link href="/eco-impact" className="w-full">
                       Eco-Impact Calculator
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/contact" className="w-full">
+                      Contact
                     </Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -278,6 +282,13 @@ export default function Navigation() {
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       Eco-Impact Calculator
+                    </Link>
+                    <Link
+                      href="/contact"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Contact
                     </Link>
                   </div>
                   
