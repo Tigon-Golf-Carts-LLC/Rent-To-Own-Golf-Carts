@@ -39,11 +39,26 @@ const CACHE_TTL = {
   slugMap: 2 * 60 * 1000,
 };
 
-export async function fetchCarts(params: {
-  pageNumber?: number;
-  pageSize?: number;
+function sortCarts(carts: DmsCart[], priceSortASC?: boolean): DmsCart[] {
+  return carts.sort((a, b) => {
+    const aHasImage = a.imageUrls && a.imageUrls.length > 0 ? 1 : 0;
+    const bHasImage = b.imageUrls && b.imageUrls.length > 0 ? 1 : 0;
+    if (aHasImage !== bHasImage) return bHasImage - aHasImage;
+
+    const aIsNew = a.isUsed ? 0 : 1;
+    const bIsNew = b.isUsed ? 0 : 1;
+    if (aIsNew !== bIsNew) return bIsNew - aIsNew;
+
+    if (priceSortASC !== undefined && a.retailPrice && b.retailPrice) {
+      return priceSortASC ? a.retailPrice - b.retailPrice : b.retailPrice - a.retailPrice;
+    }
+
+    return 0;
+  });
+}
+
+async function fetchAllFilteredCarts(params: {
   searchText?: string;
-  priceSortASC?: boolean;
   isNew?: boolean;
   isUsed?: boolean;
   isElectric?: boolean;
@@ -56,18 +71,21 @@ export async function fetchCarts(params: {
   seats?: string[];
   driveTrain?: string[];
   storeIds?: string[];
-}): Promise<{ carts: DmsCart[]; totalCarts: number }> {
-  const cacheKey = `carts:${JSON.stringify(params)}`;
-  const cached = getCached<{ carts: DmsCart[]; totalCarts: number }>(cacheKey);
+}): Promise<DmsCart[]> {
+  const filterKey = JSON.stringify({
+    searchText: params.searchText,
+    isNew: params.isNew, isUsed: params.isUsed,
+    isElectric: params.isElectric, isGas: params.isGas,
+    isStreetLegal: params.isStreetLegal, isLifted: params.isLifted,
+    makes: params.makes, models: params.models, colors: params.colors,
+    seats: params.seats, driveTrain: params.driveTrain, storeIds: params.storeIds,
+  });
+  const cacheKey = `allCarts:${filterKey}`;
+  const cached = getCached<DmsCart[]>(cacheKey);
   if (cached) return cached;
 
-  const body: any = {
-    pageNumber: params.pageNumber ?? 0,
-    pageSize: params.pageSize ?? 20,
-  };
-
+  const body: any = { pageNumber: 0, pageSize: 1000 };
   if (params.searchText) body.searchText = params.searchText;
-  if (params.priceSortASC !== undefined) body.priceSortASC = params.priceSortASC;
   if (params.isNew !== undefined) body.isNew = params.isNew;
   if (params.isUsed !== undefined) body.isUsed = params.isUsed;
   if (params.isElectric !== undefined) body.isElectric = params.isElectric;
@@ -89,9 +107,39 @@ export async function fetchCarts(params: {
 
   if (!res.ok) throw new Error(`DMS API error: ${res.status}`);
   const data = await res.json();
-  const result = { carts: data.carts || [], totalCarts: data.totalCarts || 0 };
-  setCache(cacheKey, result, CACHE_TTL.carts);
-  return result;
+  const carts: DmsCart[] = data.carts || [];
+  setCache(cacheKey, carts, CACHE_TTL.carts);
+  return carts;
+}
+
+export async function fetchCarts(params: {
+  pageNumber?: number;
+  pageSize?: number;
+  searchText?: string;
+  priceSortASC?: boolean;
+  isNew?: boolean;
+  isUsed?: boolean;
+  isElectric?: boolean;
+  isGas?: boolean;
+  isStreetLegal?: boolean;
+  isLifted?: boolean;
+  makes?: string[];
+  models?: string[];
+  colors?: string[];
+  seats?: string[];
+  driveTrain?: string[];
+  storeIds?: string[];
+}): Promise<{ carts: DmsCart[]; totalCarts: number }> {
+  const pageNumber = params.pageNumber ?? 0;
+  const pageSize = params.pageSize ?? 20;
+
+  const allCarts = await fetchAllFilteredCarts(params);
+  const sorted = sortCarts([...allCarts], params.priceSortASC);
+
+  const start = pageNumber * pageSize;
+  const paged = sorted.slice(start, start + pageSize);
+
+  return { carts: paged, totalCarts: sorted.length };
 }
 
 export async function fetchCartById(cartId: string): Promise<DmsCart | null> {
