@@ -233,10 +233,30 @@ router.get("/api/dms/slug-map", async (_req, res) => {
   }
 });
 
-// SEO Routes - Serve sitemap.xml and robots.txt from public folder
-router.get('/sitemap.xml', (req, res) => {
-  res.set('Content-Type', 'application/xml');
-  res.sendFile('sitemap.xml', { root: 'client/public' });
+// SEO Routes - Dynamic sitemap.xml with DMS inventory
+router.get('/sitemap.xml', async (req, res) => {
+  try {
+    const fs = await import('fs');
+    const path = await import('path');
+    const staticSitemap = fs.readFileSync(path.join(process.cwd(), 'client/public/sitemap.xml'), 'utf-8');
+    const trimmed = staticSitemap.replace(/<\/urlset>\s*$/, '');
+
+    const slugMap = await buildSlugMap();
+    const today = new Date().toISOString().split('T')[0];
+    const slugEntries = Object.keys(slugMap.slugToId).map(slug =>
+      `  <url>\n    <loc>https://renttoowngolfcarts.com/golfcart/${slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`
+    ).join('\n');
+
+    const dynamicSitemap = `${trimmed}\n  <!-- Live DMS Inventory (${Object.keys(slugMap.slugToId).length} carts) -->\n${slugEntries}\n\n</urlset>`;
+
+    res.set('Content-Type', 'application/xml');
+    res.set('Cache-Control', 'public, max-age=3600');
+    res.send(dynamicSitemap);
+  } catch (error) {
+    console.error("Sitemap generation error:", error);
+    res.set('Content-Type', 'application/xml');
+    res.sendFile('sitemap.xml', { root: 'client/public' });
+  }
 });
 
 router.get('/robots.txt', (req, res) => {
