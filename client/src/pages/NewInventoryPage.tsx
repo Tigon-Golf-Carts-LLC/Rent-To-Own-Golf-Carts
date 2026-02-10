@@ -227,7 +227,7 @@ export default function NewInventoryPage() {
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href={PHONE_TEL}>
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white font-semibold">
-                  <Phone className="w-5 h-5 mr-2" /> Call 1-844-844-6638
+                  <Phone className="w-5 h-5 mr-2" /> Call 1-844-422-0079
                 </Button>
               </a>
               <a href={APPLY_NOW_URL} target="_blank" rel="noopener noreferrer">
@@ -442,7 +442,7 @@ export default function NewInventoryPage() {
               </a>
               <a href={PHONE_TEL}>
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white font-semibold w-full sm:w-auto">
-                  <Phone className="w-5 h-5 mr-2" /> Call 1-844-844-6638
+                  <Phone className="w-5 h-5 mr-2" /> Call 1-844-422-0079
                 </Button>
               </a>
             </div>

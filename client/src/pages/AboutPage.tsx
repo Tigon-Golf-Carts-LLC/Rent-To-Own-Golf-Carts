@@ -328,9 +328,9 @@ export default function AboutPage() {
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
               Visit Our Showroom
             </Button>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:1-844-422-0079">
               <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
-                Call 1-844-844-6638
+                Call 1-844-422-0079
               </Button>
             </a>
           </div>

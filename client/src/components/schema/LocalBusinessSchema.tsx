@@ -37,7 +37,7 @@ export default function LocalBusinessSchema({
     latitude: "40.2005",
     longitude: "-74.0313"
   },
-  telephone = "1-844-844-6638",
+  telephone = "1-844-422-0079",
   email = "info@renttoowngolfcarts.com",
   url = "https://renttoowngolfcarts.com",
   openingHours = [

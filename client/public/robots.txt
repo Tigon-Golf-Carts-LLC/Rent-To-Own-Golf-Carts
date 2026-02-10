@@ -49,7 +49,7 @@ Allow: /*.pdf
 # Location: Carbon County, Pennsylvania
 # Services: Golf Cart Sales, Service, Rentals, Parts
 # Brands: DENAGO, EVOLUTION
-# Phone: 1-844-844-6638
+# Phone: 1-844-422-0079
 # Email: info@carbongolfcarts.com
 # Coverage: All 23 Carbon County municipalities
 # 

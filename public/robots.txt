@@ -1,7 +1,7 @@
 # Rent To Own Golf Carts - robots.txt
 # MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
 # Website: https://renttoowngolfcarts.com
-# Phone: 1-844-844-6638
+# Phone: 1-844-422-0079
 # Last Updated: 2026-01-06
 
 # ===========================================
@@ -175,4 +175,4 @@ Allow: /
 # SITEMAP REFERENCES
 Sitemap: https://renttoowngolfcarts.com/sitemap.xml
 
-# Contact: info@renttoowngolfcarts.com | 1-844-844-6638
+# Contact: info@renttoowngolfcarts.com | 1-844-422-0079

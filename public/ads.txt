@@ -10,7 +10,7 @@
 # Company: Rent To Own Golf Carts
 # Industry: Rent-to-Own Electric Golf Cart Provider
 # Website: https://renttoowngolfcarts.com
-# Contact: 1-844-844-6638
+# Contact: 1-844-422-0079
 # Service Area: ALL 50 United States
 # Business Model: Rent-to-Own with Equity Building
 
@@ -50,6 +50,6 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 # DENAGO golf carts, Evolution golf carts, electric golf carts
 
 # CONTACT FOR ADVERTISING INQUIRIES
-# Phone: 1-844-844-6638
+# Phone: 1-844-422-0079
 # Email: info@renttoowngolfcarts.com
 # Website: https://renttoowngolfcarts.com

@@ -61,7 +61,7 @@ export default function FinancingPage() {
       subtitle: "The lowest APR without hidden fees",
       description: "Competitive rates with transparent pricing",
       buttonText: "Quick Apply⟶",
-      url: "tel:1-844-844-6638",
+      url: "tel:1-844-422-0079",
       image: gllFinancialImage,
       bgColor: "bg-white",
       borderColor: "border-orange-200"
@@ -91,7 +91,7 @@ export default function FinancingPage() {
       subtitle: "Buy Now, Pay with Direct Financing",
       description: "Work directly with our financing team for personalized solutions",
       buttonText: "Quick Apply⟶",
-      url: "tel:1-844-844-6638",
+      url: "tel:1-844-422-0079",
       image: dealerDirectImage,
       bgColor: "bg-white",
       borderColor: "border-gray-200"
@@ -250,9 +250,9 @@ export default function FinancingPage() {
                   Contact our financing team today to discuss your options and find the perfect financing solution for your new golf cart.
                 </p>
                 <div className="space-y-3">
-                  <a href="tel:1-844-844-6638">
+                  <a href="tel:1-844-422-0079">
                     <Button size="lg" className="w-full bg-theme-orange hover:bg-orange-600 text-white">
-                      Call 1-844-844-6638
+                      Call 1-844-422-0079
                     </Button>
                   </a>
                   <Button size="lg" variant="outline" className="w-full">

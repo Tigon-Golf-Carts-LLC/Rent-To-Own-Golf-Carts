@@ -25,7 +25,7 @@ export interface PageSEOConfig {
 // Utility to build SEO metadata from page config
 export function buildSEOMetadata(config: PageSEOConfig): SEOMetadata {
   const title = config.h1Text;
-  const description = `${config.benefitSentence} Call 1-844-844-6638.`;
+  const description = `${config.benefitSentence} Call 1-844-422-0079.`;
   
   // Get hero image - priority: customImage > pageName background > fallback
   let heroImage = "/attached_assets/RENT_TO_OWN_GOLF_CARTS_1767728623822.png"; // fallback logo
@@ -101,7 +101,7 @@ export default function EnhancedSEOHead({ config }: EnhancedSEOHeadProps) {
       
       {/* Business Information */}
       <meta name="contact" content="info@renttoowngolfcarts.com" />
-      <meta name="phone" content="1-844-844-6638" />
+      <meta name="phone" content="1-844-422-0079" />
       <meta name="geography" content="United States - All 50 States" />
       <meta name="region" content="US-National" />
     </Helmet>

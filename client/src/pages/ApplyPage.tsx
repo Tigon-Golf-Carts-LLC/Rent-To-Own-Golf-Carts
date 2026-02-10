@@ -85,9 +85,9 @@ export default function ApplyPage() {
                     Apply Now - Get Started
                   </Button>
                 </a>
-                <a href="tel:1-844-844-6638">
+                <a href="tel:1-844-422-0079">
                   <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900 w-full sm:w-auto" data-testid="button-call-hero">
-                    Call Now 1-844-844-6638
+                    Call Now 1-844-422-0079
                   </Button>
                 </a>
               </div>
@@ -340,9 +340,9 @@ export default function ApplyPage() {
                 Apply Now - It's Free
               </Button>
             </a>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:1-844-422-0079">
               <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100 text-lg px-10 py-6" data-testid="button-call-cta">
-                Call 1-844-844-6638
+                Call 1-844-422-0079
               </Button>
             </a>
           </div>
@@ -359,7 +359,7 @@ export default function ApplyPage() {
                 <CardTitle>Questions? Call Us</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-2xl font-bold text-theme-orange mb-2">1-844-844-6638</p>
+                <p className="text-2xl font-bold text-theme-orange mb-2">1-844-422-0079</p>
                 <p className="text-gray-600">Available 7 days a week</p>
               </CardContent>
             </Card>

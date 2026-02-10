@@ -14,7 +14,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "url": "https://renttoowngolfcarts.com",
       "logo": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
       "image": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png",
-      "telephone": "1-844-844-6638",
+      "telephone": "1-844-422-0079",
       "email": "info@renttoowngolfcarts.com",
       "address": {
         "@type": "PostalAddress",

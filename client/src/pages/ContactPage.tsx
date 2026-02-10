@@ -77,18 +77,18 @@ export default function ContactPage() {
       icon: MapPin,
       label: "Rent To Own Golf Carts - National Headquarters",
       value: "Serving All 50 States Nationwide",
-      phone: "1-844-844-6638",
+      phone: "1-844-422-0079",
     },
     {
       icon: MapPin,
       label: "Nationwide Coverage",
       value: "All 50 States - Rent-to-Own Programs",
-      phone: "1-844-844-6638",
+      phone: "1-844-422-0079",
     },
     {
       icon: Phone,
       label: "Main Phone Line",
-      value: "1-844-844-6638",
+      value: "1-844-422-0079",
     },
     {
       icon: Mail,
@@ -125,10 +125,10 @@ export default function ContactPage() {
               start your journey to golf cart ownership with flexible payment options serving all 50 states.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:1-844-422-0079">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 1-844-422-0079
                 </Button>
               </a>
               <a href="mailto:info@renttoowngolfcarts.com">

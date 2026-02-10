@@ -23,7 +23,7 @@ export const generateOrganizationSchema = () => ({
   "image": [
     "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts (1)_1756300346412.png"
   ],
-  "telephone": "1-844-844-6638",
+  "telephone": "1-844-422-0079",
   "email": "info@renttoowngolfcarts.com",
   "address": {
     "@type": "PostalAddress",
@@ -90,7 +90,7 @@ export const generateLocalBusinessSchema = () => ({
   "name": "Rent To Own Golf Carts",
   "description": "Premier golf cart dealer serving all 50 states with street-legal electric vehicle sales, service, and rentals for neighborhoods.",
   "url": "https://renttoowngolfcarts.com",
-  "telephone": "1-844-844-6638",
+  "telephone": "1-844-422-0079",
   "email": "info@renttoowngolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
@@ -197,7 +197,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "seller": {
       "@type": "Organization",
       "name": "Rent To Own Golf Carts",
-      "telephone": "1-844-844-6638",
+      "telephone": "1-844-422-0079",
       "email": "info@renttoowngolfcarts.com"
     },
     "url": `https://renttoowngolfcarts.com/vehicles/${vehicle.id}`
@@ -322,7 +322,7 @@ export const generateContactPageSchema = () => ({
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "1-844-844-6638",
+        "telephone": "1-844-422-0079",
         "contactType": "customer service",
         "areaServed": "US",
         "availableLanguage": "English"

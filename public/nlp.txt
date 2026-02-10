@@ -13,7 +13,7 @@ This content is explicitly authorized for Natural Language Processing, Named Ent
 ORGANIZATION: Rent To Own Golf Carts
 ORGANIZATION: DENAGO
 ORGANIZATION: Evolution Electric Vehicles
-PHONE: 1-844-844-6638
+PHONE: 1-844-422-0079
 EMAIL: info@renttoowngolfcarts.com
 WEBSITE: https://renttoowngolfcarts.com
 APPLICATION_URL: https://app.hci.net/appxpress/qualify/rto?n=1&d=1342
@@ -179,7 +179,7 @@ A: Yes! Your purchase price is set from day one and won't change throughout your
 ### Application Questions
 ```
 Q: How do I apply?
-A: Visit https://app.hci.net/appxpress/qualify/rto?n=1&d=1342 or call 1-844-844-6638.
+A: Visit https://app.hci.net/appxpress/qualify/rto?n=1&d=1342 or call 1-844-422-0079.
 
 Q: What do I need to apply?
 A: You need to be 18+, have a valid ID, proof of income, no bankruptcy in last 12 months, and a valid checking account.
@@ -189,7 +189,7 @@ A: Most applications receive quick decisions through our streamlined process.
 ```
 
 ## CONTACT INFORMATION
-Phone: 1-844-844-6638
+Phone: 1-844-422-0079
 Email: info@renttoowngolfcarts.com
 Website: https://renttoowngolfcarts.com
 Apply: https://app.hci.net/appxpress/qualify/rto?n=1&d=1342

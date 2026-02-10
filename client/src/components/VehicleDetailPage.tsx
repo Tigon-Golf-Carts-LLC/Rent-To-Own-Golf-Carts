@@ -153,10 +153,10 @@ export default function VehicleDetailPage({
                   </div>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4 flex-wrap">
-                  <a href="tel:1-844-844-6638" className="w-full sm:w-auto">
+                  <a href="tel:1-844-422-0079" className="w-full sm:w-auto">
                     <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full">
                       <Phone className="w-5 h-5 mr-2" />
-                      Call 1-844-844-6638
+                      Call 1-844-422-0079
                     </Button>
                   </a>
                   <Link href="/contact" className="w-full sm:w-auto">
@@ -333,10 +333,10 @@ export default function VehicleDetailPage({
                   Apply Now - Rent To Own
                 </Button>
               </a>
-              <a href="tel:1-844-844-6638" className="w-full sm:w-auto">
+              <a href="tel:1-844-422-0079" className="w-full sm:w-auto">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 1-844-422-0079
                 </Button>
               </a>
               <Link href="/contact" className="w-full sm:w-auto">

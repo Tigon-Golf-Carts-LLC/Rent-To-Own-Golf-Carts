@@ -63,9 +63,9 @@ export default function StateLocationPageTemplate({ state }: StateLocationPageTe
                   View Inventory
                 </Button>
               </Link>
-              <a href="tel:1-844-844-6638">
+              <a href="tel:1-844-422-0079">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900">
-                  Call Now 1-844-844-6638
+                  Call Now 1-844-422-0079
                 </Button>
               </a>
             </div>
@@ -261,9 +261,9 @@ export default function StateLocationPageTemplate({ state }: StateLocationPageTe
                 Get Quote
               </Button>
             </Link>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:1-844-422-0079">
               <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900">
-                Call 1-844-844-6638
+                Call 1-844-422-0079
               </Button>
             </a>
           </div>

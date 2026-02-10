@@ -232,7 +232,7 @@ export default function LiveCartDetailPage() {
               </a>
               <a href={PHONE_TEL} className="flex-1">
                 <Button size="lg" className="w-full bg-theme-orange hover:bg-orange-600 text-white font-bold text-lg">
-                  <Phone className="w-5 h-5 mr-2" /> Call 1-844-844-6638
+                  <Phone className="w-5 h-5 mr-2" /> Call 1-844-422-0079
                 </Button>
               </a>
             </div>

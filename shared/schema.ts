@@ -174,5 +174,5 @@ export type DmsCartColor = z.infer<typeof DmsCartColorSchema>;
 export const S3_CARTS_URL = "https://s3.amazonaws.com/prod.docs.s3/carts/";
 export const COMING_SOON_IMAGE = "https://tigongolfcarts.com/wp-content/uploads/2024/11/TIGON-GOLF-CARTS-IMAGES-COMING-SOON.jpg";
 export const APPLY_NOW_URL = "https://app.hci.net/appxpress/qualify/rto?n=1&d=1342";
-export const PHONE_NUMBER = "1-844-844-6638";
-export const PHONE_TEL = "tel:1-844-844-6638";
+export const PHONE_NUMBER = "1-844-422-0079";
+export const PHONE_TEL = "tel:1-844-422-0079";

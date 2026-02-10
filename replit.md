@@ -42,7 +42,7 @@ I want iterative development. Ask before making major changes.
 - **Domain Migration**: Complete transition to renttoowngolfcarts.com
 - **Business Model**: Converted from traditional sales/rentals to rent-to-own programs with equity building
 - **Geographic Expansion**: Complete coverage expansion to all 50 states nationwide
-- **Phone Number**: 1-844-844-6638 (unchanged)
+- **Phone Number**: 1-844-422-0079 (unchanged)
 - **Email**: info@renttoowngolfcarts.com
 
 ### Business Model Features

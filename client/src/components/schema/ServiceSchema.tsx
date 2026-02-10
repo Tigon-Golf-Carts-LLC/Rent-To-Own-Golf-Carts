@@ -33,7 +33,7 @@ export default function ServiceSchema({
       "provider": {
         "@type": "LocalBusiness",
         "name": provider,
-        "telephone": "1-844-844-6638",
+        "telephone": "1-844-422-0079",
         "email": "info@renttoowngolfcarts.com",
         "address": {
           "@type": "PostalAddress",
@@ -55,7 +55,7 @@ export default function ServiceSchema({
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
         "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://renttoowngolfcarts.com" : undefined,
-        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-844-6638" : undefined
+        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-422-0079" : undefined
       })),
       ...(offers.length > 0 && {
         "offers": offers.map(offer => ({

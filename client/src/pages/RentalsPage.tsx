@@ -160,7 +160,7 @@ export default function RentalsPage() {
                   </div>
                 </div>
 
-                <a href="tel:1-844-844-6638">
+                <a href="tel:1-844-422-0079">
                   <Button className={`w-full ${program.popular ? 'bg-theme-orange hover:bg-orange-600' : 'bg-theme-primary hover:bg-blue-800'} text-white`} data-testid={`button-call-program-${index}`}>
                     <Phone className="w-4 h-4 mr-2" />
                     GET STARTED TODAY
@@ -188,9 +188,9 @@ export default function RentalsPage() {
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Build equity with every payment. Our rent-to-own programs help you own a premium electric golf cart while working on your credit, saving for a down payment, or managing variable income. Serving all 50 states.
             </p>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:1-844-422-0079">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white" data-testid="button-hero-call">
-                Call 1-844-844-6638
+                Call 1-844-422-0079
               </Button>
             </a>
           </div>
@@ -302,9 +302,9 @@ export default function RentalsPage() {
             <p className="text-lg mb-8 max-w-3xl mx-auto opacity-90">
               Our friendly team is here to help you find the perfect rent-to-own program for your situation. We serve all 50 states and have programs designed for every financial situation.
             </p>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:1-844-422-0079">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white" data-testid="button-help-call">
-                Call Now 1-844-844-6638
+                Call Now 1-844-422-0079
               </Button>
             </a>
           </div>

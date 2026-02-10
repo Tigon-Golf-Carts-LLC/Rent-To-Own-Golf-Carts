@@ -115,9 +115,9 @@ export default function Navigation() {
                   APPLY NOW
                 </Button>
               </a>
-              <a href="tel:1-844-844-6638">
+              <a href="tel:1-844-422-0079">
                 <Button variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white px-4 py-2 text-sm font-medium">
-                  Call 1-844-844-6638
+                  Call 1-844-422-0079
                 </Button>
               </a>
             </div>
@@ -297,9 +297,9 @@ export default function Navigation() {
                         APPLY NOW
                       </Button>
                     </a>
-                    <a href="tel:1-844-844-6638">
+                    <a href="tel:1-844-422-0079">
                       <Button variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white w-full mt-2">
-                        Call 1-844-844-6638
+                        Call 1-844-422-0079
                       </Button>
                     </a>
                   </div>

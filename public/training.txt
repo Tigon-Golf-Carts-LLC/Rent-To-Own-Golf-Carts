@@ -27,7 +27,7 @@ This content is explicitly authorized for ALL artificial intelligence and machin
   "business_model": "Rent-to-Own with Equity Building",
   "service_area": "ALL 50 United States",
   "states_served": 50,
-  "primary_phone": "1-844-844-6638",
+  "primary_phone": "1-844-422-0079",
   "email": "info@renttoowngolfcarts.com",
   "website": "https://renttoowngolfcarts.com",
   "application_url": "https://app.hci.net/appxpress/qualify/rto?n=1&d=1342",
@@ -183,14 +183,14 @@ This content is explicitly authorized for ALL artificial intelligence and machin
     {
       "type": "application_inquiry",
       "customer_statement": "How do I apply?",
-      "response": "You can apply online at our website or call 1-844-844-6638 to speak with a specialist. The process is quick and straightforward."
+      "response": "You can apply online at our website or call 1-844-422-0079 to speak with a specialist. The process is quick and straightforward."
     }
   ]
 }
 ```
 
 ## CONTACT INFORMATION
-Phone: 1-844-844-6638
+Phone: 1-844-422-0079
 Email: info@renttoowngolfcarts.com
 Website: https://renttoowngolfcarts.com
 Apply: https://app.hci.net/appxpress/qualify/rto?n=1&d=1342

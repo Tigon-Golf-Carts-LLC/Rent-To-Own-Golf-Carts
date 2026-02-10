@@ -190,17 +190,17 @@ export default function MunicipalityRentalPage({
           <p>{plan.renewal}</p>
           <p>{plan.delivery}</p>
         </div>
-        <a href="tel:1-844-844-6638">
+        <a href="tel:1-844-422-0079">
           <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
             <Phone className="w-4 h-4 mr-2" />
-            Call 1-844-844-6638
+            Call 1-844-422-0079
           </Button>
         </a>
       </CardContent>
     </Card>
   );
 
-  const businessPhone = "1-844-844-6638";
+  const businessPhone = "1-844-422-0079";
 
   return (
     <>

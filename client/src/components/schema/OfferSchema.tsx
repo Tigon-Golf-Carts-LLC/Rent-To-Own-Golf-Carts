@@ -35,7 +35,7 @@ export default function OfferSchema({
   validThrough,
   seller = {
     name: "Atlantic County Golf Carts",
-    telephone: "1-844-844-6638",
+    telephone: "1-844-422-0079",
     email: "info@renttoowngolfcarts.com"
   },
   eligibleRegion = "Atlantic County, NJ",

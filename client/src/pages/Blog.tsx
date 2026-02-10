@@ -131,9 +131,9 @@ export default function Blog() {
                 View Inventory
               </Button>
             </Link>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:1-844-422-0079">
               <Button size="lg" variant="outline">
-                Call 1-844-844-6638
+                Call 1-844-422-0079
               </Button>
             </a>
           </div>

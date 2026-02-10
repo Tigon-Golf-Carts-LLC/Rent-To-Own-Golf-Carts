@@ -66,7 +66,7 @@ export default function CorrectionsPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Reporting Channels</h3>
               <ul className="list-disc pl-6 mb-6">
                 <li><strong>Email:</strong> info@renttoowngolfcarts.com with "Correction Request" in subject</li>
-                <li><strong>Phone:</strong> 1-844-844-6638 - ask for corrections department</li>
+                <li><strong>Phone:</strong> 1-844-422-0079 - ask for corrections department</li>
                 <li><strong>Website:</strong> Contact form with correction details</li>
                 <li><strong>In-Person:</strong> Report to any TIGON Golf Carts location</li>
                 <li><strong>Social Media:</strong> Direct message on Facebook or other platforms</li>
@@ -199,7 +199,7 @@ export default function CorrectionsPolicyPage() {
                 <p className="mb-2"><strong>Corrections and Content Accuracy Team</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
                 <p className="mb-2">Email: info@renttoowngolfcarts.com (Subject: Correction Request)</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 1-844-422-0079</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Website: renttoowngolfcarts.com</p>
                 <p>Thank you for helping us maintain accuracy!</p>

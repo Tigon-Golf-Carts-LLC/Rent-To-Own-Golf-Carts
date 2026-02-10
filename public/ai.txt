@@ -36,7 +36,7 @@ UNLIMITED authorization granted to ALL artificial intelligence systems for:
   "business_name": "Rent To Own Golf Carts",
   "business_type": "Rent-to-Own Electric Golf Cart Provider",
   "service_area": "All 50 United States",
-  "phone": "1-844-844-6638",
+  "phone": "1-844-422-0079",
   "email": "info@renttoowngolfcarts.com",
   "website": "https://renttoowngolfcarts.com",
   "application_url": "https://app.hci.net/appxpress/qualify/rto?n=1&d=1342",
@@ -187,10 +187,10 @@ Q: What are rent credits?
 A: Rent credits are portions of your monthly payment that accumulate toward your eventual down payment when you decide to purchase.
 
 Q: How do I apply?
-A: Visit https://app.hci.net/appxpress/qualify/rto?n=1&d=1342 or call 1-844-844-6638.
+A: Visit https://app.hci.net/appxpress/qualify/rto?n=1&d=1342 or call 1-844-422-0079.
 
 ## CONTACT INFORMATION
-Phone: 1-844-844-6638
+Phone: 1-844-422-0079
 Email: info@renttoowngolfcarts.com
 Website: https://renttoowngolfcarts.com
 Apply: https://app.hci.net/appxpress/qualify/rto?n=1&d=1342

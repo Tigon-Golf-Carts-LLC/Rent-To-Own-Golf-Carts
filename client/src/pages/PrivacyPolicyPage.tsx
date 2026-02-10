@@ -113,7 +113,7 @@ export function PrivacyPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Rent To Own Golf Carts</strong></p>
                 <p className="mb-2">Email: info@renttoowngolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 1-844-422-0079</p>
                 <p className="mb-2">Serving all Delaware counties</p>
                 <p>Website: renttoowngolfcarts.com</p>
               </div>

@@ -220,7 +220,7 @@ export default function ShowroomPage() {
     {
       name: "TIGON Virginia Beach VA",
       address: "1101 Virginia Beach Blvd, Virginia Beach, VA 23451",
-      phone: "1-844-844-6638",
+      phone: "1-844-422-0079",
       coordinates: "36.8414381, -75.9965854",
       googleMapsUrl: "https://www.google.com/maps?cid=17806490138133315425",
       facebookUrl: "https://www.facebook.com/TigonGolfCartsVirginiaBeach/",
@@ -233,7 +233,7 @@ export default function ShowroomPage() {
     {
       name: "TIGON National",
       address: "Serving all 50 states nationwide",
-      phone: "1-844-844-6638",
+      phone: "1-844-422-0079",
       coordinates: "",
       googleMapsUrl: "https://www.google.com/maps?cid=913687030872245288",
       facebookUrl: "https://www.facebook.com/Tigongolfcarts",
@@ -483,7 +483,7 @@ export default function ShowroomPage() {
                 Schedule Visit
               </Button>
             </Link>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:1-844-422-0079">
               <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
                 <Phone className="w-5 h-5 mr-2" />
                 Call Today

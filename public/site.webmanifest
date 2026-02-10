@@ -1,7 +1,7 @@
 {
   "name": "Shoreside Golf Carts - Eastern Coastline's Premier Electric Golf Cart Dealership",
   "short_name": "Shoreside Golf Carts",
-  "description": "Eastern Coastline's premier electric golf cart dealership serving 400+ beach locations from Maine to Florida. DENAGO & Evolution vehicles, sales, service, rentals, financing. Call 1-844-844-6638.",
+  "description": "Eastern Coastline's premier electric golf cart dealership serving 400+ beach locations from Maine to Florida. DENAGO & Evolution vehicles, sales, service, rentals, financing. Call 1-844-422-0079.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e2e55",
@@ -153,7 +153,7 @@
     {
       "name": "Contact & Service",
       "short_name": "Contact",
-      "description": "Call 1-844-844-6638 for sales and service",
+      "description": "Call 1-844-422-0079 for sales and service",
       "url": "/contact",
       "icons": [
         {

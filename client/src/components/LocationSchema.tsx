@@ -24,7 +24,7 @@ export default function LocationSchema({
       "url": `https://renttoowngolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
       "logo": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts_logo.png",
       "image": "https://renttoowngolfcarts.com/attached_assets/Rent To Own Golf Carts_logo.png",
-      "telephone": "1-844-844-6638",
+      "telephone": "1-844-422-0079",
       "email": "info@renttoowngolfcarts.com",
       "address": {
         "@type": "PostalAddress",
